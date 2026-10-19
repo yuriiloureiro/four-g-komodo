@@ -5,5 +5,45 @@
   },
   "Home": {
     "placeholder": "Deine Komodo-Reise beginnt hier."
+  },
+  "Hero": {
+    "eyebrow": "FOUR-G Home Stay & Komodo Tour · Labuan Bajo",
+    "title": "Komodo, so wie Einheimische es kennen",
+    "subtitle": "Bootstouren, Inselwanderungen und eine gemütliche Unterkunft – mit lokalen Guides geplant und direkt per WhatsApp gebucht.",
+    "cta": "Touren ansehen",
+    "planner": {
+      "title": "Plane deine Reise",
+      "trip": "Tour",
+      "date": "Ungefähres Datum",
+      "dateHint": "Flexible Daten? Einfach leer lassen.",
+      "guests": "Reisende",
+      "submit": "Per WhatsApp planen",
+      "note": "Wir antworten mit Verfügbarkeit und Preisen.",
+      "options": {
+        "komodo2d1n": "Komodo 2 Tage / 1 Nacht (Boot)",
+        "komodo3d2n": "Komodo 3 Tage / 2 Nächte (Boot)",
+        "fullDay": "Ganztägige Speedboat-Tour",
+        "lombokFlores": "Lombok → Flores (4 Tage)",
+        "floresLombok": "Flores → Lombok (4 Tage)",
+        "waeRebo": "Dorf Wae Rebo (2 Tage)",
+        "stayOnly": "Nur Unterkunft",
+        "unsure": "Noch unsicher, hilf mir bei der Auswahl"
+      }
+    }
+  },
+  "Header": {
+    "skipToContent": "Zum Inhalt springen",
+    "homeLabel": "FOUR-G Home Stay & Komodo Tour – Startseite",
+    "nav": {
+      "trips": "Touren",
+      "stay": "Unterkunft",
+      "destinations": "Reiseziele",
+      "faq": "FAQ",
+      "contact": "Kontakt"
+    },
+    "whatsapp": "Per WhatsApp buchen",
+    "language": "Sprache",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen"
   }
 }

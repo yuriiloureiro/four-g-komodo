@@ -5,5 +5,45 @@
   },
   "Home": {
     "placeholder": "Perjalanan Komodo Anda dimulai di sini."
+  },
+  "Hero": {
+    "eyebrow": "FOUR-G Home Stay & Komodo Tour · Labuan Bajo",
+    "title": "Komodo, seperti yang dikenal warga lokal",
+    "subtitle": "Tur kapal, trekking pulau, dan penginapan nyaman, diatur bersama pemandu lokal dan dipesan langsung lewat WhatsApp.",
+    "cta": "Lihat paket tur",
+    "planner": {
+      "title": "Rencanakan perjalanan Anda",
+      "trip": "Paket",
+      "date": "Perkiraan tanggal",
+      "dateHint": "Tanggal fleksibel? Biarkan kosong.",
+      "guests": "Jumlah wisatawan",
+      "submit": "Rencanakan via WhatsApp",
+      "note": "Kami balas dengan ketersediaan dan harga.",
+      "options": {
+        "komodo2d1n": "Komodo 2 hari / 1 malam (kapal)",
+        "komodo3d2n": "Komodo 3 hari / 2 malam (kapal)",
+        "fullDay": "Speedboat sehari penuh",
+        "lombokFlores": "Lombok → Flores (4 hari)",
+        "floresLombok": "Flores → Lombok (4 hari)",
+        "waeRebo": "Desa Wae Rebo (2 hari)",
+        "stayOnly": "Hanya penginapan",
+        "unsure": "Belum tahu, bantu saya memilih"
+      }
+    }
+  },
+  "Header": {
+    "skipToContent": "Lewati ke konten",
+    "homeLabel": "FOUR-G Home Stay & Komodo Tour – beranda",
+    "nav": {
+      "trips": "Tur",
+      "stay": "Penginapan",
+      "destinations": "Destinasi",
+      "faq": "FAQ",
+      "contact": "Kontak"
+    },
+    "whatsapp": "Pesan via WhatsApp",
+    "language": "Bahasa",
+    "openMenu": "Buka menu",
+    "closeMenu": "Tutup menu"
   }
 }

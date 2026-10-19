@@ -5,5 +5,45 @@
   },
   "Home": {
     "placeholder": "Sua viagem a Komodo começa aqui."
+  },
+  "Hero": {
+    "eyebrow": "FOUR-G Home Stay & Komodo Tour · Labuan Bajo",
+    "title": "Komodo, do jeito que os locais conhecem",
+    "subtitle": "Passeios de barco, trilhas nas ilhas e uma hospedagem aconchegante, organizados com guias locais e reservados direto pelo WhatsApp.",
+    "cta": "Ver os passeios",
+    "planner": {
+      "title": "Monte sua viagem",
+      "trip": "Passeio",
+      "date": "Data aproximada",
+      "dateHint": "Datas flexíveis? Deixe em branco.",
+      "guests": "Viajantes",
+      "submit": "Montar pelo WhatsApp",
+      "note": "Respondemos com disponibilidade e preços.",
+      "options": {
+        "komodo2d1n": "Komodo 2 dias / 1 noite (barco)",
+        "komodo3d2n": "Komodo 3 dias / 2 noites (barco)",
+        "fullDay": "Dia inteiro de lancha",
+        "lombokFlores": "Lombok → Flores (4 dias)",
+        "floresLombok": "Flores → Lombok (4 dias)",
+        "waeRebo": "Vilarejo de Wae Rebo (2 dias)",
+        "stayOnly": "Só a hospedagem",
+        "unsure": "Ainda não sei, me ajude a escolher"
+      }
+    }
+  },
+  "Header": {
+    "skipToContent": "Pular para o conteúdo",
+    "homeLabel": "FOUR-G Home Stay & Komodo Tour – início",
+    "nav": {
+      "trips": "Passeios",
+      "stay": "Hospedagem",
+      "destinations": "Destinos",
+      "faq": "Dúvidas",
+      "contact": "Contato"
+    },
+    "whatsapp": "Reservar no WhatsApp",
+    "language": "Idioma",
+    "openMenu": "Abrir menu",
+    "closeMenu": "Fechar menu"
   }
 }
