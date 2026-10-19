@@ -1,0 +1,359 @@
+{
+  "_readme": "Source: texts pasted by the client via Yuri on 2026-10-19. Base language: English. Fields marked toConfirm need the client's answer before launch. Park entrance fees change often: keep them here, never hard-coded in components.",
+  "currency": "IDR",
+  "contact": {
+    "whatsapp": "6285338252325",
+    "whatsappDisplay": "+62 853-3825-2325",
+    "address": "Jl. Wisata, Batu Cermin, Kec. Komodo, Kab. Manggarai Barat, Nusa Tenggara Timur, Indonesia",
+    "geo": { "lat": -8.4784744, "lng": 119.9030464 },
+    "googleBusinessProfile": "https://maps.app.goo.gl/hApp4f2YqUSZZQar9"
+  },
+  "packages": [
+    {
+      "id": "komodo-2d1n",
+      "name": "Sharing Trip 2D1N Explore Komodo",
+      "category": "boat-trip",
+      "duration": { "days": 2, "nights": 1 },
+      "departures": "Daily (toConfirm)",
+      "pricing": {
+        "unit": "per person",
+        "tiers": [
+          { "label": "Sharing cabin (4-6 persons)", "idr": 3000000 },
+          {
+            "label": "Private cabin (2 persons, minimum 2 persons)",
+            "idr": 3500000
+          }
+        ]
+      },
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Labuan Bajo - Kelor Island - Manjarite Beach - Kalong Island",
+          "meals": "Lunch, dinner",
+          "summary": "Pick-up at your hotel lobby or Komodo Airport between 09:30 and 10:30 by shared car to the harbour. Sail between 11:00 and 12:00. Trekking and snorkeling at Kelor Island, lunch on board, then more snorkeling at Manjarite Beach. Late afternoon sail to Kalong Island for sunset and thousands of bats flying out of the mangroves. Dinner and overnight on the boat."
+        },
+        {
+          "day": 2,
+          "title": "Padar Island - Long Pink Beach - Komodo Island - Manta Point - Labuan Bajo",
+          "meals": "Breakfast on board (lunch not listed, toConfirm)",
+          "summary": "Early morning trek to the top of Padar Island for sunrise. Breakfast on board, then snorkeling and relaxing at Pink Beach. Trek on Komodo Island to see Komodo dragons and other wildlife. Snorkel with manta rays at Manta Point, then sail back to Labuan Bajo. Tour ends."
+        }
+      ],
+      "includes": [
+        "Pick-up and return transfer",
+        "4 meals",
+        "English-speaking guide",
+        "Snorkeling equipment",
+        "Mineral water",
+        "Coffee and tea on board"
+      ],
+      "excludes": [
+        "All entrance fees (IDR 650,000 per person)",
+        "Tips and personal expenses"
+      ],
+      "notes": ["Manta rays are not guaranteed: depends on the day."]
+    },
+    {
+      "id": "komodo-3d2n",
+      "name": "Sharing Trip 3D2N Explore Komodo",
+      "category": "boat-trip",
+      "duration": { "days": 3, "nights": 2 },
+      "departures": "Daily (toConfirm)",
+      "pricing": {
+        "unit": "per person",
+        "boats": [
+          {
+            "boat": "Standard boat",
+            "tiers": [
+              { "label": "Sharing cabin (4-6 persons)", "idr": 4750000 },
+              {
+                "label": "Private cabin (2 persons, minimum 2 persons)",
+                "idr": 5500000
+              }
+            ]
+          },
+          {
+            "boat": "Semi Phinisi",
+            "tiers": [
+              { "label": "Sharing cabin", "idr": 5500000 },
+              { "label": "Private cabin", "idr": 6500000 },
+              { "label": "Master cabin", "idr": 7000000 },
+              { "label": "Master cabin with balcony", "idr": 8000000 }
+            ]
+          }
+        ]
+      },
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Labuan Bajo - Kelor Island - Manjarite Beach - Kalong Island",
+          "meals": "Lunch, dinner",
+          "summary": "Pick-up at your hotel lobby or Komodo Airport between 09:30 and 10:30 by shared car to the harbour. Sail between 11:00 and 12:00. Trekking and snorkeling at Kelor Island, lunch on board, then more snorkeling at Manjarite Beach. Late afternoon sail to Kalong Island for sunset and the bat flight. Dinner and overnight on the boat."
+        },
+        {
+          "day": 2,
+          "title": "Padar Island - Long Pink Beach - Komodo Island - Taka Makassar - Manta Point - Siaba",
+          "meals": "Breakfast, lunch, dinner",
+          "summary": "Early morning trek to the top of Padar Island for sunrise. Breakfast on board, then snorkeling in crystal clear water and relaxing at Pink Beach. Trek on Komodo Island to see Komodo dragons and other wildlife. Lunch on board at Taka Makassar. Snorkel with manta rays at Manta Point, then sail to Siaba for dinner and overnight."
+        },
+        {
+          "day": 3,
+          "title": "Siaba - Sebayur - Labuan Bajo",
+          "meals": "Breakfast, lunch",
+          "summary": "Snorkel to see turtles and beautiful coral gardens, then breakfast. Sail to Sebayur for a last snorkeling stop, lunch, and sail back to Labuan Bajo. Tour ends."
+        }
+      ],
+      "includes": [
+        "Pick-up and return transfer",
+        "7 meals",
+        "English-speaking guide",
+        "Snorkeling equipment",
+        "Mineral water",
+        "Coffee and tea on board"
+      ],
+      "excludes": [
+        "All entrance fees (IDR 650,000 per person)",
+        "Tips and personal expenses"
+      ],
+      "notes": ["Manta rays are not guaranteed: depends on the day."]
+    },
+    {
+      "id": "full-day-speedboat",
+      "name": "Sharing Trip Full Day: Six Top Destinations of Komodo National Park",
+      "category": "day-trip",
+      "duration": { "days": 1, "nights": 0 },
+      "departures": "Daily (toConfirm)",
+      "pricing": {
+        "unit": "per person",
+        "toConfirm": "Client text shows two values (IDR 1,200,000 and IDR 1,450,000) without saying what each one means. The Booking.com host text says IDR 1,250,000.",
+        "values": [1200000, 1450000]
+      },
+      "pickup": "Hotel pick-up between 06:00 and 06:40 (the pick-up timetable says 06:30-06:40, toConfirm)",
+      "schedule": [
+        { "time": "08:00", "stop": "Trekking at Padar Island" },
+        { "time": "10:00", "stop": "Snorkeling and relaxing at Pink Beach" },
+        { "time": "12:00", "stop": "Trekking at Komodo Island" },
+        { "time": "13:30", "stop": "Snorkeling at Taka Makassar" },
+        { "time": "14:00", "stop": "Snorkeling at Manta Point" },
+        { "time": "15:30", "stop": "Kanawa Island or Siaba" },
+        { "time": "16:30", "stop": "Back to Labuan Bajo" }
+      ],
+      "includes": [
+        "Pick-up and return transfer",
+        "Lunch box",
+        "English-speaking guide",
+        "Mineral water",
+        "Snorkeling equipment",
+        "Life jacket"
+      ],
+      "excludes": [
+        "Komodo National Park entrance fees (foreigner IDR 500,000 per person, local IDR 250,000 per person)",
+        "Tips and personal expenses"
+      ],
+      "notes": []
+    },
+    {
+      "id": "lombok-to-flores-4d3n",
+      "name": "Sharing Trip 4D3N Lombok - Sumbawa - Komodo - Flores",
+      "category": "crossing",
+      "duration": { "days": 4, "nights": 3 },
+      "departures": "Every Monday, Wednesday and Saturday",
+      "route": "Senggigi (Lombok) to Labuan Bajo (Flores)",
+      "pricing": {
+        "unit": "per person",
+        "tiers": [
+          { "label": "Share deck", "idr": 3800000 },
+          {
+            "label": "Share cabin (max 4 persons per room)",
+            "idr": 4500000,
+            "toConfirm": "Client text reads 4.5000.000, a typo. Confirm 4,500,000."
+          },
+          { "label": "Private cabin (max 2 persons per room)", "idr": 4800000 }
+        ],
+        "toConfirm": "Client text also shows a headline of IDR 4,800,000 and IDR 5,000,000. Confirm what the headline means."
+      },
+      "meetingPoint": "Office in Senggigi at 10:30. Free breakfast at the office. Pick-ups: Gili from 07:30, Bangsal from 08:00, Senggigi from 09:30. Pick-up in Kuta Lombok costs an extra IDR 100,000 per person and starts at 08:00.",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Senggigi - Kayangan Harbour - Kenawa Island",
+          "meals": "Lunch, dinner",
+          "summary": "Leave Senggigi around 11:00 by bus to Kayangan Harbour (arrive around 14:30). Lunch on the boat around 15:00, then sail to Kenawa Island. Easy trek to the top for sunset. Night sailing to Salah Bay. Overnight on the boat."
+        },
+        {
+          "day": 2,
+          "title": "Salah Bay - Whale Shark",
+          "meals": "Breakfast, lunch, dinner",
+          "summary": "Morning snorkeling in Salah Bay to try to see whale sharks (not guaranteed, depends on the day). Then about 18 hours of sailing without stops to Komodo Island, arriving around 06:00 the next day."
+        },
+        {
+          "day": 3,
+          "title": "Komodo Island - Long Pink Beach - Padar Island",
+          "meals": "Breakfast, lunch, dinner",
+          "summary": "Walk in the jungle on Komodo Island to see Komodo dragons and other wildlife. Sail to Long Pink Beach for snorkeling. In the afternoon, trek to the top of Padar Island for the panorama, then back to the boat for the night."
+        },
+        {
+          "day": 4,
+          "title": "Manjarite Beach - Kelor Island - Labuan Bajo Harbour",
+          "meals": "Breakfast, lunch",
+          "summary": "After breakfast, sail to Manjarite for snorkeling (turtles are possible, not guaranteed). Then Kelor Island: a 7-minute walk to the viewpoint, snorkeling and beach time (baby sharks near the shore on a lucky day, not guaranteed). The trip ends at Labuan Bajo Harbour around 14:00. The airport is 10 minutes from the harbour by taxi."
+        }
+      ],
+      "includes": [
+        "4 days and 3 nights on the boat",
+        "Meals during the trip",
+        "Drinking water, coffee and tea",
+        "Komodo National Park entrance fee",
+        "English-speaking tour guide",
+        "Snorkeling equipment (mask and snorkel, no fins)",
+        "Boat ticket from Gili T and Gili Air",
+        "Transfers from Bangsal, Senggigi and Mataram (wording toConfirm)"
+      ],
+      "excludes": [
+        "Hotel in Lombok or Labuan Bajo",
+        "Alcoholic and soft drinks, snacks",
+        "Travel insurance",
+        "Transfer to your hotel or the airport in Labuan Bajo",
+        "Towels",
+        "Personal expenses"
+      ],
+      "boatFacilities": [
+        "Snorkeling equipment (no fins)",
+        "Mattress, pillows and blanket",
+        "Cool box",
+        "Radio contact, GPS and AIS",
+        "Locker for valuables",
+        "Shared toilet and kitchen",
+        "Hot water",
+        "Fresh water for flushing",
+        "Life jacket for everyone",
+        "Life raft and ring buoy",
+        "Electricity to charge phones",
+        "Small boat for beach transfers"
+      ],
+      "whatToBring": [
+        "Towel",
+        "Swimsuit",
+        "Sunscreen",
+        "Cash",
+        "Trekking shoes",
+        "Snacks",
+        "Drinks of your choice"
+      ]
+    },
+    {
+      "id": "flores-to-lombok-4d3n",
+      "name": "Sharing Trip 4D3N Sailing Flores - Komodo - Sumbawa - Lombok",
+      "category": "crossing",
+      "duration": { "days": 4, "nights": 3 },
+      "departures": "Every Wednesday, Friday and Sunday",
+      "route": "Labuan Bajo (Flores) to Lombok",
+      "pricing": {
+        "unit": "per person",
+        "tiers": [
+          { "label": "Share deck", "idr": 3800000 },
+          { "label": "Share cabin (air-conditioned)", "idr": 4200000 },
+          {
+            "label": "Private cabin (air-conditioned, max 2 persons)",
+            "idr": 4500000
+          }
+        ],
+        "toConfirm": "Client text also shows a headline of IDR 4,500,000 and IDR 5,000,000. Confirm what the headline means."
+      },
+      "departureTime": "09:10 (the text also says meeting point at the Labuan Bajo office at 10:00, toConfirm)",
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Labuan Bajo - Kelor Island - Manjarite - Long Pink Beach",
+          "meals": "Lunch, dinner",
+          "summary": "Meet at the Labuan Bajo office. Kelor Island: 7 to 12 minute walk to the viewpoint, then beach time or snorkeling. Snorkeling at Manjarite (coral reefs, small fish, turtles on a lucky day). Snorkeling and relaxing at Long Pink Beach. Sail to Padar Island Bay for the night on the boat."
+        },
+        {
+          "day": 2,
+          "title": "Padar Island - Pink Beach - Komodo Island - Manta Point - Night sailing",
+          "meals": "Breakfast, lunch, dinner",
+          "summary": "Start trekking Padar Island at 05:30 for sunrise and the view. Snorkeling at Pink Beach. Walk on Komodo Island to see Komodo dragons, wild pigs, Timor deer and more. Snorkel at Manta Point (manta rays not guaranteed). Then 15 to 17 hours of night sailing to Moyo Island."
+        },
+        {
+          "day": 3,
+          "title": "Moyo Island - Medang Island",
+          "meals": "Not listed (toConfirm)",
+          "summary": "25-minute walk to a waterfall and a swim in its natural pool, then snorkeling. Another snorkeling stop at Medang Island. Sunset from the boat on the way to Kenawa Island."
+        },
+        {
+          "day": 4,
+          "title": "Kenawa Island - Kayangan Harbour - Mataram - Senggigi - Bangsal",
+          "meals": "Not listed (toConfirm)",
+          "summary": "Short walk up a small hill on Kenawa Island for sunrise. Sail to Kayangan Harbour (arrive around 09:00 or 10:00). A free bus takes you on to Mataram, Senggigi or Bangsal."
+        }
+      ],
+      "includes": [
+        "4 days and 3 nights trip",
+        "Komodo National Park entrance fee",
+        "Meals during the trip",
+        "Drinking water, coffee and tea",
+        "English-speaking tour guide",
+        "Bus to Mataram, Senggigi and Bangsal Harbour",
+        "Pick-up from your hotel in Labuan Bajo",
+        "Mask and snorkel (no fins)"
+      ],
+      "excludes": [
+        "Personal expenses",
+        "Travel insurance",
+        "Return flight ticket",
+        "Accommodation",
+        "Tips"
+      ],
+      "safetyEquipment": [
+        "Life jacket for everyone",
+        "Two life rafts",
+        "Radio contact",
+        "GPS and navigation",
+        "Lifeboat"
+      ]
+    },
+    {
+      "id": "wae-rebo-2d1n",
+      "name": "Adventure Wae Rebo 2D1N",
+      "category": "land-trek",
+      "duration": { "days": 2, "nights": 1 },
+      "departures": "Daily (toConfirm)",
+      "pricing": {
+        "unit": "per person, based on minimum 2 persons",
+        "toConfirm": "Client text shows two values (IDR 3,000,000 and IDR 3,500,000) without saying what each one means.",
+        "values": [3000000, 3500000]
+      },
+      "itinerary": [
+        {
+          "day": 1,
+          "title": "Labuan Bajo - Denge Village - Wae Rebo",
+          "meals": "Lunch, dinner",
+          "summary": "Leave Labuan Bajo at 07:00 for a long drive to Dintor village. Lunch stop, then motorbike to the trekking post. Trek about 2.5 to 3 hours to the village. On arrival, a welcome ritual by the village head at the main house, then check-in at the dormitory. Shared dinner at 19:00 with all guests and local cuisine, then free time."
+        },
+        {
+          "day": 2,
+          "title": "Wae Rebo - Labuan Bajo",
+          "meals": "Breakfast, lunch",
+          "summary": "Shared breakfast at 07:00, then walk through the jungle back to the trekking post. A motorbike takes you to Dintor, then you drive back to Labuan Bajo with lunch in Lembor. On arrival, check in at your hotel. Dinner at your own expense."
+        }
+      ],
+      "includes": [
+        "Private charter car",
+        "Meals",
+        "English-speaking guide",
+        "Motorbike from Denge to the trekking start point",
+        "All entrance fees",
+        "One night in the Wae Rebo dormitory",
+        "Driver, mineral water and Wae Luu (wording toConfirm)",
+        "1 breakfast and 1 dinner"
+      ],
+      "excludes": []
+    }
+  ],
+  "stayExtras": {
+    "source": "Booking.com host description (to confirm with the client)",
+    "scooterRentalIdrPerDay": 100000,
+    "laundryIdrPerKg": 15000
+  },
+  "privateTrips": "Private Phinisi charter and private speedboat: on request via WhatsApp (no details received yet)."
+}
