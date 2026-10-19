@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/* ===== Paleta Four-G (caderno de viagem de Labuan Bajo) ===== */
+@theme inline {
+  --color-deep: #0f2f33; /* verde profundo: textos e fundos escuros */
+  --color-teal: #1b7f79; /* verde-água: links, detalhes */
+  --color-orange: #f28c38; /* laranja pôr do sol: botões e destaques */
+  --color-sand: #e9d8b4; /* areia: seções alternadas */
+  --color-paper: #fbf7ee; /* papel: fundo principal */
+
+  /* Fontes (variáveis criadas em layout.tsx) */
+  --font-display: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-dm-sans), system-ui, sans-serif;
+
+  /* Tipografia fluida: mínimo no celular, máximo no desktop */
+  --text-display: clamp(2.5rem, 1.2rem + 6vw, 6rem);
+  --text-h1: clamp(2.25rem, 1.4rem + 4vw, 4.5rem);
+  --text-h2: clamp(1.75rem, 1.2rem + 2.5vw, 3rem);
+  --text-h3: clamp(1.25rem, 1.05rem + 1vw, 1.75rem);
+  --text-body: clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+}
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-deep);
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: 1.6;
+}
+
+/* Títulos usam a serifada */
+h1,
+h2,
+h3 {
+  font-family: var(--font-display);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+/* Foco visível para navegação por teclado (acessibilidade) */
+:focus-visible {
+  outline: 3px solid var(--color-orange);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Respeita quem pediu menos movimento no sistema */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
