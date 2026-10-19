@@ -6,3 +6,50 @@ export function whatsappUrl(message?: string): string {
   const base = `https://wa.me/${WHATSAPP_NUMBER}`;
   return message ? `${base}?text=${encodeURIComponent(message)}` : base;
 }
+
+// Rótulos em inglês (idioma da equipe), na mesma ordem do select do planejador.
+// As chaves precisam ser iguais às de "Hero.planner.options" nos arquivos messages/*.json
+export const TRIP_LABELS_EN = {
+  komodo2d1n: "Komodo 2 days / 1 night (boat)",
+  komodo3d2n: "Komodo 3 days / 2 nights (boat)",
+  fullDay: "Full-day speedboat",
+  lombokFlores: "Lombok to Flores (4 days)",
+  floresLombok: "Flores to Lombok (4 days)",
+  waeRebo: "Wae Rebo village (2 days)",
+  stayOnly: "Home stay only",
+  unsure: "Not sure yet, please help me choose",
+} as const;
+
+export type TripKey = keyof typeof TRIP_LABELS_EN;
+export const TRIP_KEYS = Object.keys(TRIP_LABELS_EN) as TripKey[];
+
+type TripPlan = {
+  trip: string;
+  guests: number;
+  date: string; // formato AAAA-MM-DD ou vazio (datas flexíveis)
+  locale: string; // idioma do site em que o visitante estava
+};
+
+// Monta o link do WhatsApp com o pedido do visitante, sempre em inglês.
+// Os valores são validados: nada digitado livremente entra no texto.
+export function tripPlanUrl({ trip, guests, date, locale }: TripPlan): string {
+  const tripLabel = TRIP_KEYS.includes(trip as TripKey)
+    ? TRIP_LABELS_EN[trip as TripKey]
+    : TRIP_LABELS_EN.unsure;
+
+  const safeGuests = Number.isFinite(guests)
+    ? Math.min(20, Math.max(1, Math.round(guests)))
+    : 1;
+
+  const safeDate = /^\d{4}-\d{2}-\d{2}$/.test(date) ? date : "flexible";
+
+  const message = [
+    "Hello FOUR-G team! I'd like to plan a trip.",
+    `Trip: ${tripLabel}`,
+    `Travelers: ${safeGuests}`,
+    `Approximate date: ${safeDate}`,
+    `(Sent from the website, language: ${locale.toUpperCase()})`,
+  ].join("\n");
+
+  return whatsappUrl(message);
+}

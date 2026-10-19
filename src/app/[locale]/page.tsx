@@ -1,22 +1,17 @@
-import { useTranslations } from "next-intl";
 import { Header } from "@/components/layout/Header";
+import { Hero } from "@/components/sections/Hero";
 
 export default function HomePage() {
-  const t = useTranslations("Home");
-
   return (
     <>
       <Header />
-      <main
-        id="main"
-        className="flex min-h-[200vh] flex-1 flex-col items-center gap-8 bg-deep px-4 pt-40 text-center text-paper"
-      >
-        <h1 className="text-(length:--text-h1) font-display font-extrabold">
-          Four<span className="text-orange">-G</span>
-        </h1>
-        <p className="max-w-prose text-(length:--text-h3)">
-          {t("placeholder")}
-        </p>
+      <main id="main" className="flex-1">
+        <Hero />
+
+        {/* Marcador temporário: as próximas seções entram aqui */}
+        <section id="trips" className="min-h-[70vh] bg-paper px-4 py-24">
+          <p className="mx-auto max-w-7xl text-center">Trips (em breve)</p>
+        </section>
       </main>
     </>
   );
