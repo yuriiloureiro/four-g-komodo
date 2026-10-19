@@ -96,5 +96,38 @@
     "staff": "Nota da equipe no Booking.com",
     "airport": "do aeroporto de Labuan Bajo",
     "direct": "Fale direto com a equipe, sem formulários"
+  },
+  "Destinations": {
+    "eyebrow": "Os lugares",
+    "heading": "Para onde o barco e a estrada levam você",
+    "intro": "Algumas das paradas das nossas viagens. Cada viagem passa por uma combinação diferente, e confirmamos o roteiro com você pelo WhatsApp.",
+    "swipe": "Deslize para ver mais",
+    "cta": "Diga quais você quer conhecer",
+    "items": {
+      "padar": {
+        "name": "Ilha de Padar",
+        "tag": "Parque Nacional de Komodo",
+        "text": "Uma subida curta até o mirante sobre três baías, o cartão-postal do Parque Nacional de Komodo.",
+        "alt": "Mirante sobre as baías e as colinas verdes da ilha de Padar"
+      },
+      "pinkBeach": {
+        "name": "Pink Beach",
+        "tag": "Parque Nacional de Komodo",
+        "text": "Areia de tom rosado pelos fragmentos de coral vermelho, com água clara para nadar e fazer snorkel.",
+        "alt": "Faixa de areia da Pink Beach com água turquesa e transparente"
+      },
+      "kenawa": {
+        "name": "Ilha de Kenawa",
+        "tag": "Rota Lombok–Flores",
+        "text": "Uma ilha pequena e tranquila, com um morro para subir e água clara para um mergulho.",
+        "alt": "Ilha de Kenawa com água turquesa calma e um morro verde"
+      },
+      "waeRebo": {
+        "name": "Wae Rebo",
+        "tag": "Montanhas de Flores",
+        "text": "Uma aldeia de casas cônicas nas montanhas de Flores, alcançada a pé pela floresta.",
+        "alt": "Casas cônicas de palha da aldeia de Wae Rebo entre as montanhas de Flores"
+      }
+    }
   }
 }
