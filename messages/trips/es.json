@@ -1,0 +1,227 @@
+{
+  "eyebrow": "Excursiones y tours",
+  "heading": "Seis formas de conocer Komodo",
+  "intro": "Tours compartidos con guías locales, desde un día en lancha rápida hasta una travesía de cuatro días entre Lombok y Flores. Los precios son por persona. Dinos tus fechas por WhatsApp y confirmamos la disponibilidad.",
+  "from": "Desde",
+  "perPerson": "por persona",
+  "days": "{count, plural, one {# día} other {# días}}",
+  "nights": "{count, plural, one {# noche} other {# noches}}",
+  "itinerary": "Itinerario",
+  "prices": "Precios",
+  "included": "Qué incluye",
+  "notIncluded": "No incluye",
+  "goodToKnow": "Conviene saber",
+  "meals": "Comidas",
+  "bookCta": "Consulta este tour por WhatsApp",
+  "pricesNote": "Precios en rupias indonesias (IDR). El precio final y la disponibilidad se confirman por WhatsApp.",
+  "tiers": {
+    "sharingCabin": "Camarote compartido (4–6 personas)",
+    "privateCabin": "Camarote privado (2 personas, mínimo 2)",
+    "sharingCabinPlain": "Camarote compartido",
+    "privateCabinPlain": "Camarote privado",
+    "masterCabin": "Camarote master",
+    "masterBalcony": "Camarote master con balcón",
+    "shareDeck": "Cubierta compartida",
+    "sharedCabinMax4": "Camarote compartido (máx. 4 por habitación)",
+    "sharedCabinAc": "Camarote compartido con aire acondicionado",
+    "privateCabinMax2": "Camarote privado (máx. 2 por habitación)",
+    "privateCabinAc": "Camarote privado con aire acondicionado (máx. 2)"
+  },
+  "boats": {
+    "standardBoat": "Barco estándar",
+    "semiPhinisi": "Semi Phinisi"
+  },
+  "items": {
+    "komodo2d1n": {
+      "name": "Komodo 2 días / 1 noche",
+      "tagline": "El clásico circuito de Komodo en barco compartido: amanecer en Padar, Pink Beach, dragones y mantarrayas.",
+      "highlights": ["Vuelo de murciélagos al atardecer", "Amanecer en Padar", "Snorkel en Pink Beach", "Dragones de Komodo"],
+      "departures": "Salidas diarias, confirmadas por WhatsApp.",
+      "imageAlt": "Barco de madera navegando al atardecer frente a Labuan Bajo",
+      "itinerary": [
+        {
+          "label": "Día 1",
+          "title": "Labuan Bajo – Isla Kelor – Playa Manjarite – Isla Kalong",
+          "meals": "Almuerzo, cena",
+          "summary": "Recogida en el lobby de tu hotel o en el aeropuerto de Komodo entre las 09:30 y las 10:30, y traslado compartido al puerto. Zarpamos entre las 11:00 y las 12:00. Trekking y snorkel en la isla Kelor, almuerzo a bordo y más snorkel en la playa Manjarite. A última hora de la tarde navegamos a la isla Kalong para ver el atardecer y la salida de miles de murciélagos desde los manglares. Cena y noche a bordo."
+        },
+        {
+          "label": "Día 2",
+          "title": "Isla Padar – Pink Beach – Isla Komodo – Manta Point – Labuan Bajo",
+          "meals": "Desayuno a bordo",
+          "summary": "Trekking de madrugada a la cima de la isla Padar para ver el amanecer. Desayuno a bordo y después snorkel y descanso en Pink Beach. Caminata en la isla Komodo para ver dragones de Komodo y otra fauna. Snorkel con mantarrayas en Manta Point y regreso en barco a Labuan Bajo, donde termina el tour."
+        }
+      ],
+      "includes": ["Recogida y traslado de regreso", "4 comidas", "Guía que habla inglés", "Equipo de snorkel", "Agua mineral", "Café y té a bordo"],
+      "excludes": ["Todas las entradas ({entrance} por persona)", "Propinas y gastos personales"],
+      "notes": ["No se garantiza ver mantarrayas. Depende del día."]
+    },
+    "komodo3d2n": {
+      "name": "Komodo 3 días / 2 noches",
+      "tagline": "Más tiempo en el agua: dos noches a bordo, tortugas, jardines de coral y un ritmo más tranquilo. Elige entre barco estándar o semi Phinisi.",
+      "highlights": ["Dos noches a bordo", "Amanecer en Padar", "Dragones de Komodo", "Tortugas y jardines de coral"],
+      "departures": "Salidas diarias, confirmadas por WhatsApp.",
+      "imageAlt": "Vista desde la cima de la isla Padar sobre sus bahías curvas",
+      "itinerary": [
+        {
+          "label": "Día 1",
+          "title": "Labuan Bajo – Isla Kelor – Playa Manjarite – Isla Kalong",
+          "meals": "Almuerzo, cena",
+          "summary": "Recogida en el lobby de tu hotel o en el aeropuerto de Komodo entre las 09:30 y las 10:30, y traslado compartido al puerto. Zarpamos entre las 11:00 y las 12:00. Trekking y snorkel en la isla Kelor, almuerzo a bordo y más snorkel en la playa Manjarite. A última hora de la tarde navegamos a la isla Kalong para ver el atardecer y el vuelo de los murciélagos. Cena y noche a bordo."
+        },
+        {
+          "label": "Día 2",
+          "title": "Isla Padar – Pink Beach – Isla Komodo – Taka Makassar – Manta Point – Siaba",
+          "meals": "Desayuno, almuerzo, cena",
+          "summary": "Trekking de madrugada a la cima de la isla Padar para ver el amanecer. Desayuno a bordo y después snorkel en aguas cristalinas y descanso en Pink Beach. Caminata en la isla Komodo para ver dragones de Komodo y otra fauna. Almuerzo a bordo en Taka Makassar. Snorkel con mantarrayas en Manta Point y navegación hasta Siaba para la cena y la noche."
+        },
+        {
+          "label": "Día 3",
+          "title": "Siaba – Sebayur – Labuan Bajo",
+          "meals": "Desayuno, almuerzo",
+          "summary": "Snorkel para ver tortugas y hermosos jardines de coral, y después el desayuno. Navegación hasta Sebayur para una última parada de snorkel y el almuerzo, y regreso a Labuan Bajo, donde termina el tour."
+        }
+      ],
+      "includes": ["Recogida y traslado de regreso", "7 comidas", "Guía que habla inglés", "Equipo de snorkel", "Agua mineral", "Café y té a bordo"],
+      "excludes": ["Todas las entradas ({entrance} por persona)", "Propinas y gastos personales"],
+      "notes": ["No se garantiza ver mantarrayas. Depende del día."]
+    },
+    "fullDay": {
+      "name": "Komodo día completo en lancha rápida",
+      "tagline": "Seis lugares imperdibles del Parque Nacional de Komodo en un solo día, con recogida en el hotel y almuerzo incluido.",
+      "highlights": ["Trekking en Padar", "Pink Beach", "Dragones de Komodo", "Manta Point"],
+      "departures": "Salidas diarias, confirmadas por WhatsApp.",
+      "imageAlt": "Pink Beach en el Parque Nacional de Komodo",
+      "itinerary": [
+        { "label": "Madrugada", "title": "Recogida en el hotel (alrededor de las 06:00–06:40)" },
+        { "label": "08:00", "title": "Trekking en la isla Padar" },
+        { "label": "10:00", "title": "Snorkel y descanso en Pink Beach" },
+        { "label": "12:00", "title": "Trekking en la isla Komodo" },
+        { "label": "13:30", "title": "Snorkel en Taka Makassar" },
+        { "label": "14:00", "title": "Snorkel en Manta Point" },
+        { "label": "15:30", "title": "Isla Kanawa o Siaba" },
+        { "label": "16:30", "title": "Regreso a Labuan Bajo" }
+      ],
+      "includes": ["Recogida y traslado de regreso", "Almuerzo en caja", "Guía que habla inglés", "Agua mineral", "Equipo de snorkel", "Chaleco salvavidas"],
+      "excludes": ["Entradas al Parque Nacional de Komodo (extranjeros {entranceForeign} por persona, residentes locales {entranceLocal} por persona)", "Propinas y gastos personales"]
+    },
+    "lombokFlores": {
+      "name": "De Lombok a Flores, 4 días / 3 noches",
+      "tagline": "Una travesía en barco de Senggigi a Labuan Bajo por Sumbawa y Komodo: tiburones ballena (con suerte), dragones y Padar.",
+      "highlights": ["Atardecer en la isla Kenawa", "Snorkel con tiburones ballena (no garantizado)", "Dragones de Komodo", "Panorámica de Padar"],
+      "departures": "Salidas todos los lunes, miércoles y sábados.",
+      "imageAlt": "Isla Kenawa, una pequeña isla verde cerca de Lombok",
+      "itinerary": [
+        {
+          "label": "Día 1",
+          "title": "Senggigi – Puerto de Kayangan – Isla Kenawa",
+          "meals": "Almuerzo, cena",
+          "summary": "Salida de Senggigi hacia las 11:00 en autobús al puerto de Kayangan (llegada hacia las 14:30). Almuerzo a bordo hacia las 15:00 y navegación a la isla Kenawa, con una subida fácil a la cima para ver el atardecer. Navegación nocturna hasta la bahía de Salah. Noche a bordo."
+        },
+        {
+          "label": "Día 2",
+          "title": "Bahía de Salah – Tiburones ballena",
+          "meals": "Desayuno, almuerzo, cena",
+          "summary": "Snorkel por la mañana en la bahía de Salah para intentar ver tiburones ballena (no garantizado, depende del día). Después, unas 18 horas de navegación sin paradas hasta la isla Komodo, adonde se llega hacia las 06:00 del día siguiente."
+        },
+        {
+          "label": "Día 3",
+          "title": "Isla Komodo – Long Pink Beach – Isla Padar",
+          "meals": "Desayuno, almuerzo, cena",
+          "summary": "Caminata por la selva de la isla Komodo para ver dragones de Komodo y otra fauna. Navegación a Long Pink Beach para hacer snorkel. Por la tarde, trekking a la cima de la isla Padar para disfrutar de la panorámica y regreso al barco para pasar la noche."
+        },
+        {
+          "label": "Día 4",
+          "title": "Playa Manjarite – Isla Kelor – Puerto de Labuan Bajo",
+          "meals": "Desayuno, almuerzo",
+          "summary": "Tras el desayuno, navegación a Manjarite para hacer snorkel (es posible ver tortugas, no garantizado). Después, la isla Kelor: 7 minutos a pie hasta el mirador, snorkel y tiempo de playa (con suerte, tiburones bebé cerca de la orilla, no garantizado). El viaje termina en el puerto de Labuan Bajo hacia las 14:00. El aeropuerto está a 10 minutos del puerto en taxi."
+        }
+      ],
+      "extras": [
+        {
+          "title": "Punto de encuentro",
+          "text": "Oficina en Senggigi a las 10:30, con desayuno gratis. Recogidas: Gili desde las 07:30, Bangsal desde las 08:00 y Senggigi desde las 09:30. La recogida en Kuta Lombok cuesta {kutaPickup} más por persona y empieza a las 08:00."
+        },
+        {
+          "title": "A bordo",
+          "items": ["Equipo de snorkel (sin aletas)", "Colchón, almohadas y manta", "Nevera portátil", "Radio, GPS y AIS", "Taquilla para objetos de valor", "Baño y cocina compartidos", "Agua caliente", "Chalecos salvavidas para todos, balsa salvavidas y aro salvavidas", "Electricidad para cargar el teléfono", "Bote pequeño para llegar a las playas"]
+        },
+        {
+          "title": "Qué llevar",
+          "items": ["Toalla", "Bañador", "Protector solar", "Efectivo", "Calzado de trekking", "Snacks", "Bebidas a tu elección"]
+        }
+      ],
+      "includes": ["3 noches en el barco", "Comidas durante el viaje", "Agua potable, café y té", "Entrada al Parque Nacional de Komodo", "Guía turístico que habla inglés", "Equipo de snorkel (máscara y tubo, sin aletas)", "Billete de barco desde Gili T y Gili Air", "Traslados desde Bangsal, Senggigi y Mataram"],
+      "excludes": ["Hotel en Lombok o en Labuan Bajo", "Bebidas (con y sin alcohol) y snacks", "Seguro de viaje", "Traslado a tu hotel o al aeropuerto en Labuan Bajo", "Toallas", "Gastos personales"],
+      "notes": ["No se garantiza ver tiburones ballena, tortugas ni tiburones bebé. Depende del día."]
+    },
+    "floresLombok": {
+      "name": "De Flores a Lombok, 4 días / 3 noches",
+      "tagline": "La travesía en sentido contrario: primero Kelor, Padar y Komodo, y después Moyo, Medang y Kenawa.",
+      "highlights": ["Amanecer en Padar", "Dragones de Komodo", "Baño en una cascada de la isla Moyo", "Amanecer en Kenawa"],
+      "departures": "Salidas todos los miércoles, viernes y domingos.",
+      "imageAlt": "Arrecife de coral con peces de colores visto haciendo snorkel",
+      "itinerary": [
+        {
+          "label": "Día 1",
+          "title": "Labuan Bajo – Isla Kelor – Manjarite – Long Pink Beach",
+          "meals": "Almuerzo, cena",
+          "summary": "Encuentro en la oficina de Labuan Bajo. Isla Kelor: de 7 a 12 minutos a pie hasta el mirador, y después tiempo de playa o snorkel. Snorkel en Manjarite (arrecifes de coral, peces pequeños y, con suerte, tortugas) y en Long Pink Beach. Navegación a la bahía de la isla Padar y noche a bordo."
+        },
+        {
+          "label": "Día 2",
+          "title": "Isla Padar – Pink Beach – Isla Komodo – Manta Point – Navegación nocturna",
+          "meals": "Desayuno, almuerzo, cena",
+          "summary": "Empezamos el trekking en Padar a las 05:30 para ver el amanecer y la vista. Snorkel en Pink Beach. Caminata en la isla Komodo para ver dragones de Komodo, jabalíes, ciervos de Timor y más. Snorkel en Manta Point (no se garantiza ver mantarrayas). Después, de 15 a 17 horas de navegación nocturna hasta la isla Moyo."
+        },
+        {
+          "label": "Día 3",
+          "title": "Isla Moyo – Isla Medang",
+          "summary": "Caminata de 25 minutos hasta una cascada y baño en su piscina natural, y después snorkel. Otra parada de snorkel en la isla Medang. Atardecer desde el barco camino de la isla Kenawa."
+        },
+        {
+          "label": "Día 4",
+          "title": "Isla Kenawa – Puerto de Kayangan – Mataram – Senggigi – Bangsal",
+          "summary": "Breve caminata por una pequeña colina de la isla Kenawa para ver el amanecer. Navegación al puerto de Kayangan (llegada hacia las 09:00 o las 10:00). Un autobús gratuito te lleva después a Mataram, Senggigi o Bangsal."
+        }
+      ],
+      "extras": [
+        {
+          "title": "Punto de encuentro",
+          "text": "Encuentro en la oficina de Labuan Bajo por la mañana. La hora exacta se confirma por WhatsApp. La recogida en tu hotel de Labuan Bajo está incluida."
+        },
+        {
+          "title": "Seguridad a bordo",
+          "items": ["Chalecos salvavidas para todos", "Dos balsas salvavidas", "Radio", "GPS y navegación", "Bote salvavidas"]
+        }
+      ],
+      "includes": ["3 noches en el barco", "Entrada al Parque Nacional de Komodo", "Comidas durante el viaje", "Agua potable, café y té", "Guía turístico que habla inglés", "Autobús a Mataram, Senggigi y el puerto de Bangsal", "Recogida en tu hotel de Labuan Bajo", "Máscara y tubo (sin aletas)"],
+      "excludes": ["Gastos personales", "Seguro de viaje", "Billete de vuelo de regreso", "Alojamiento", "Propinas"],
+      "notes": ["No se garantiza ver mantarrayas. Depende del día."]
+    },
+    "waeRebo": {
+      "name": "Aldea de Wae Rebo, 2 días / 1 noche",
+      "tagline": "Un trekking hasta las casas cónicas de Wae Rebo, en lo alto de las montañas de Flores, con una noche en la aldea.",
+      "highlights": ["Trekking por la selva (unas 2,5 a 3 horas)", "Ritual de bienvenida en la casa principal", "Noche en el dormitorio de la aldea", "Cena compartida con cocina local"],
+      "departures": "Salidas diarias, confirmadas por WhatsApp.",
+      "priceNote": "Por persona, para al menos 2 personas.",
+      "imageAlt": "Casas tradicionales cónicas de la aldea de Wae Rebo, en las montañas",
+      "itinerary": [
+        {
+          "label": "Día 1",
+          "title": "Labuan Bajo – Aldea de Denge – Wae Rebo",
+          "meals": "Almuerzo, cena",
+          "summary": "Salida de Labuan Bajo a las 07:00 para un largo trayecto en coche hasta el pueblo de Dintor. Parada para almorzar y después trayecto en moto hasta el inicio del sendero. Trekking de unas 2,5 a 3 horas hasta la aldea. A la llegada, el jefe de la aldea celebra un ritual de bienvenida en la casa principal y después te instalas en el dormitorio. Cena compartida a las 19:00 con todos los huéspedes y cocina local, y tiempo libre."
+        },
+        {
+          "label": "Día 2",
+          "title": "Wae Rebo – Labuan Bajo",
+          "meals": "Desayuno, almuerzo",
+          "summary": "Desayuno compartido a las 07:00 y regreso a pie por la selva hasta el inicio del sendero. Una moto te lleva a Dintor y de ahí vuelves en coche a Labuan Bajo, con almuerzo en Lembor. A la llegada, check-in en tu hotel. La cena corre por tu cuenta."
+        }
+      ],
+      "includes": ["Coche privado con conductor", "Comidas durante el viaje", "Guía que habla inglés", "Moto de Denge al inicio del sendero", "Todas las entradas", "Una noche en el dormitorio de Wae Rebo", "Agua mineral"],
+      "excludes": ["Cena del día 2 en Labuan Bajo"]
+    }
+  }
+}
