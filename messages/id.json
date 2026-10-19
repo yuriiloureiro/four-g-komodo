@@ -5,5 +5,20 @@
   },
   "Home": {
     "placeholder": "Perjalanan Komodo Anda dimulai di sini."
+  },
+  "Header": {
+    "skipToContent": "Lewati ke konten",
+    "homeLabel": "FOUR-G Home Stay & Komodo Tour – beranda",
+    "nav": {
+      "trips": "Tur",
+      "stay": "Penginapan",
+      "destinations": "Destinasi",
+      "faq": "FAQ",
+      "contact": "Kontak"
+    },
+    "whatsapp": "Pesan via WhatsApp",
+    "language": "Bahasa",
+    "openMenu": "Buka menu",
+    "closeMenu": "Tutup menu"
   }
 }

@@ -5,5 +5,20 @@
   },
   "Home": {
     "placeholder": "Deine Komodo-Reise beginnt hier."
+  },
+  "Header": {
+    "skipToContent": "Zum Inhalt springen",
+    "homeLabel": "FOUR-G Home Stay & Komodo Tour – Startseite",
+    "nav": {
+      "trips": "Touren",
+      "stay": "Unterkunft",
+      "destinations": "Reiseziele",
+      "faq": "FAQ",
+      "contact": "Kontakt"
+    },
+    "whatsapp": "Per WhatsApp buchen",
+    "language": "Sprache",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen"
   }
 }
