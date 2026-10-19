@@ -2,6 +2,7 @@ import { Header } from "@/components/layout/Header";
 import { Hero } from "@/components/sections/Hero";
 import { Trips } from "@/components/sections/Trips";
 import { Stay } from "@/components/sections/Stay";
+import { Trust } from "@/components/sections/Trust";
 
 export default function HomePage() {
   return (
@@ -9,6 +10,7 @@ export default function HomePage() {
       <Header />
       <main id="main" className="flex-1">
         <Hero />
+        <Trust />
         <Trips />
         <Stay />
         {/* próximas seções entram aqui */}

@@ -89,5 +89,12 @@
     },
     "photosHint": "Ingin lihat kamarnya dulu? Minta foto asli lewat WhatsApp.",
     "book": "Tanya kamar ini"
+  },
+  "Trust": {
+    "label": "Mengapa wisatawan percaya pada kami",
+    "booking": "Skor tamu di Booking.com, dari {count} ulasan",
+    "staff": "Penilaian staf di Booking.com",
+    "airport": "dari bandara Labuan Bajo",
+    "direct": "Hubungi tim langsung, tanpa formulir"
   }
 }

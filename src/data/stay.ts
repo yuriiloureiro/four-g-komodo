@@ -57,3 +57,11 @@ export const ROOMS: Room[] = [
     featured: true,
   },
 ];
+
+// Números exibidos na faixa de confiança (Booking.com).
+// Confirme no Booking antes de publicar e atualize aqui se mudarem.
+export const BOOKING_STATS = {
+  score: 8.5, // nota geral
+  reviews: 187, // número de avaliações
+  staff: 9.5, // nota da equipe
+} as const;
