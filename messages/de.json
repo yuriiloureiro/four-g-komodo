@@ -45,5 +45,49 @@
     "language": "Sprache",
     "openMenu": "Menü öffnen",
     "closeMenu": "Menü schließen"
+  },
+  "Stay": {
+    "eyebrow": "Wo Sie schlafen",
+    "heading": "Drei Zimmer, in die man nach den Inseln gern zurückkehrt",
+    "intro": "Ein Homestay in Labuan Bajo mit klimatisierten Zimmern und kostenlosem WLAN, nur 2 km vom Flughafen entfernt. Wählen Sie die passende Größe; Preis und Verfügbarkeit bestätigen wir per WhatsApp.",
+    "size": "{size} m²",
+    "bedsRating": "Betten mit {score} bewertet, von {count} Gästen auf Booking.com",
+    "rooms": {
+      "double": {
+        "name": "Doppelzimmer",
+        "bed": "1 extragroßes Doppelbett",
+        "bath": "Gemeinschaftsbad",
+        "view": "Blick auf eine ruhige Straße"
+      },
+      "deluxe": {
+        "name": "Deluxe-Zimmer",
+        "bed": "Doppelbett oder 2 Einzelbetten",
+        "bath": "Eigenes Bad mit Badewanne",
+        "view": "Stadtblick vom Balkon"
+      },
+      "superior": {
+        "name": "Superior Doppelzimmer",
+        "bed": "1 extragroßes Doppelbett",
+        "bath": "Eigenes Bad mit Badewanne",
+        "view": "Stadtblick vom Balkon"
+      }
+    },
+    "features": {
+      "ac": "Klimaanlage",
+      "wifi": "Kostenloses WLAN",
+      "terrace": "Terrasse",
+      "balcony": "Balkon",
+      "seating": "Sitzbereich",
+      "desk": "Schreibtisch",
+      "bathtub": "Badewanne"
+    },
+    "extrasTitle": "Praktisch dazu",
+    "extras": {
+      "scooter": "Rollervermietung: {scooter} pro Tag",
+      "laundry": "Wäscheservice: {laundry} pro kg",
+      "transfer": "Transfers gegen Aufpreis möglich"
+    },
+    "photosHint": "Möchten Sie das Zimmer vorher sehen? Fragen Sie per WhatsApp nach echten Fotos.",
+    "book": "Dieses Zimmer anfragen"
   }
 }

@@ -45,5 +45,49 @@
     "language": "Bahasa",
     "openMenu": "Buka menu",
     "closeMenu": "Tutup menu"
+  },
+  "Stay": {
+    "eyebrow": "Tempat menginap",
+    "heading": "Tiga kamar untuk pulang setelah menjelajah pulau",
+    "intro": "Homestay di Labuan Bajo dengan kamar ber-AC dan Wi-Fi gratis, hanya 2 km dari bandara. Pilih ukuran yang cocok; harga dan ketersediaan kami konfirmasi lewat WhatsApp.",
+    "size": "{size} m²",
+    "bedsRating": "Tempat tidur dinilai {score} oleh {count} tamu di Booking.com",
+    "rooms": {
+      "double": {
+        "name": "Kamar Double",
+        "bed": "1 tempat tidur double ekstra besar",
+        "bath": "Kamar mandi bersama",
+        "view": "Pemandangan jalan yang tenang"
+      },
+      "deluxe": {
+        "name": "Kamar Deluxe",
+        "bed": "Tempat tidur double atau 2 tempat tidur single",
+        "bath": "Kamar mandi pribadi dengan bak mandi",
+        "view": "Pemandangan kota dari balkon"
+      },
+      "superior": {
+        "name": "Kamar Double Superior",
+        "bed": "1 tempat tidur double ekstra besar",
+        "bath": "Kamar mandi pribadi dengan bak mandi",
+        "view": "Pemandangan kota dari balkon"
+      }
+    },
+    "features": {
+      "ac": "AC",
+      "wifi": "Wi-Fi gratis",
+      "terrace": "Teras",
+      "balcony": "Balkon",
+      "seating": "Area duduk",
+      "desk": "Meja kerja",
+      "bathtub": "Bak mandi"
+    },
+    "extrasTitle": "Biar makin mudah",
+    "extras": {
+      "scooter": "Sewa skuter: {scooter} per hari",
+      "laundry": "Laundry: {laundry} per kg",
+      "transfer": "Transfer tersedia dengan biaya tambahan"
+    },
+    "photosHint": "Ingin lihat kamarnya dulu? Minta foto asli lewat WhatsApp.",
+    "book": "Tanya kamar ini"
   }
 }

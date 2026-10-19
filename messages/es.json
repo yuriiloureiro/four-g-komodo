@@ -45,5 +45,49 @@
     "language": "Idioma",
     "openMenu": "Abrir menú",
     "closeMenu": "Cerrar menú"
+  },
+  "Stay": {
+    "eyebrow": "Dónde dormir",
+    "heading": "Tres habitaciones a las que volver después de las islas",
+    "intro": "Un homestay en Labuan Bajo con habitaciones con aire acondicionado y Wi-Fi gratis, a solo 2 km del aeropuerto. Elige el tamaño que mejor te venga; confirmamos precio y disponibilidad por WhatsApp.",
+    "size": "{size} m²",
+    "bedsRating": "Camas valoradas con {score} por {count} huéspedes en Booking.com",
+    "rooms": {
+      "double": {
+        "name": "Habitación doble",
+        "bed": "1 cama doble extragrande",
+        "bath": "Baño compartido",
+        "view": "Vista a una calle tranquila"
+      },
+      "deluxe": {
+        "name": "Habitación Deluxe",
+        "bed": "Cama doble o 2 camas individuales",
+        "bath": "Baño privado con bañera",
+        "view": "Vista a la ciudad desde el balcón"
+      },
+      "superior": {
+        "name": "Habitación doble superior",
+        "bed": "1 cama doble extragrande",
+        "bath": "Baño privado con bañera",
+        "view": "Vista a la ciudad desde el balcón"
+      }
+    },
+    "features": {
+      "ac": "Aire acondicionado",
+      "wifi": "Wi-Fi gratis",
+      "terrace": "Terraza",
+      "balcony": "Balcón",
+      "seating": "Zona de estar",
+      "desk": "Escritorio",
+      "bathtub": "Bañera"
+    },
+    "extrasTitle": "Para facilitarte la estancia",
+    "extras": {
+      "scooter": "Alquiler de scooter: {scooter} al día",
+      "laundry": "Lavandería: {laundry} por kg",
+      "transfer": "Traslados disponibles con coste adicional"
+    },
+    "photosHint": "¿Quieres ver la habitación antes? Pídenos fotos reales por WhatsApp.",
+    "book": "Consultar esta habitación"
   }
 }
