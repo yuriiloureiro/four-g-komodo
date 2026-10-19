@@ -89,5 +89,12 @@
     },
     "photosHint": "¿Quieres ver la habitación antes? Pídenos fotos reales por WhatsApp.",
     "book": "Consultar esta habitación"
+  },
+  "Trust": {
+    "label": "Por qué confían en nosotros los viajeros",
+    "booking": "Puntuación de huéspedes en Booking.com, con {count} opiniones",
+    "staff": "Valoración del personal en Booking.com",
+    "airport": "del aeropuerto de Labuan Bajo",
+    "direct": "Habla directo con el equipo, sin formularios"
   }
 }
