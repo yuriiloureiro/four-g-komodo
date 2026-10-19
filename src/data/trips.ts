@@ -41,7 +41,7 @@ export type Trip = {
 export const TRIPS: Trip[] = [
   {
     key: "komodo2d1n",
-    image: "/images/trips/sunset-sail.webp",
+    image: "/images/trips/komodo-2d1n.webp",
     durationDays: 2,
     nights: 1,
     fromIdr: 3_000_000,
@@ -56,7 +56,7 @@ export const TRIPS: Trip[] = [
   },
   {
     key: "komodo3d2n",
-    image: "/images/destinations/padar-view.webp",
+    image: "/images/trips/komodo-3d2n.webp",
     durationDays: 3,
     nights: 2,
     fromIdr: 4_750_000,
@@ -81,7 +81,7 @@ export const TRIPS: Trip[] = [
   },
   {
     key: "fullDay",
-    image: "/images/destinations/pink-beach.webp",
+    image: "/images/trips/komodo-full-day.webp",
     durationDays: 1,
     nights: 0,
     fromIdr: 1_200_000,
@@ -90,7 +90,7 @@ export const TRIPS: Trip[] = [
   },
   {
     key: "lombokFlores",
-    image: "/images/destinations/kenawa-lombok.webp",
+    image: "/images/trips/lombok-flores.webp",
     durationDays: 4,
     nights: 3,
     fromIdr: 3_800_000,
@@ -106,7 +106,7 @@ export const TRIPS: Trip[] = [
   },
   {
     key: "floresLombok",
-    image: "/images/trips/coral-reef.webp",
+    image: "/images/trips/flores-lombok.webp",
     durationDays: 4,
     nights: 3,
     fromIdr: 3_800_000,
@@ -122,7 +122,7 @@ export const TRIPS: Trip[] = [
   },
   {
     key: "waeRebo",
-    image: "/images/destinations/wae-rebo.webp",
+    image: "/images/trips/wae-rebo.webp",
     durationDays: 2,
     nights: 1,
     fromIdr: 3_000_000,

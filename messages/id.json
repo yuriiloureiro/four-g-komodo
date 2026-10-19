@@ -96,5 +96,38 @@
     "staff": "Penilaian staf di Booking.com",
     "airport": "dari bandara Labuan Bajo",
     "direct": "Hubungi tim langsung, tanpa formulir"
+  },
+  "Destinations": {
+    "eyebrow": "Tempat-tempat",
+    "heading": "Ke mana perahu dan jalan darat membawa Anda",
+    "intro": "Beberapa pemberhentian dalam perjalanan kami. Setiap trip mengunjungi kombinasi yang berbeda, dan rute kami konfirmasi lewat WhatsApp.",
+    "swipe": "Geser untuk melihat lainnya",
+    "cta": "Beri tahu kami mana yang ingin dikunjungi",
+    "items": {
+      "padar": {
+        "name": "Pulau Padar",
+        "tag": "Taman Nasional Komodo",
+        "text": "Pendakian singkat ke puncak yang menghadap tiga teluk, kartu pos Taman Nasional Komodo.",
+        "alt": "Titik pandang di atas teluk dan bukit hijau Pulau Padar"
+      },
+      "pinkBeach": {
+        "name": "Pink Beach",
+        "tag": "Taman Nasional Komodo",
+        "text": "Pasir kemerahan muda dari serpihan karang merah, dengan air jernih untuk berenang dan snorkeling.",
+        "alt": "Garis pantai Pink Beach dengan air biru kehijauan yang jernih"
+      },
+      "kenawa": {
+        "name": "Pulau Kenawa",
+        "tag": "Rute Lombok–Flores",
+        "text": "Pulau kecil yang tenang dengan bukit untuk didaki dan air jernih untuk berenang.",
+        "alt": "Pulau Kenawa dengan air tenang berwarna toska dan bukit hijau"
+      },
+      "waeRebo": {
+        "name": "Wae Rebo",
+        "tag": "Pegunungan Flores",
+        "text": "Desa dengan rumah berbentuk kerucut di pegunungan Flores, dicapai dengan berjalan kaki melewati hutan.",
+        "alt": "Rumah kerucut beratap jerami di desa Wae Rebo di antara pegunungan Flores"
+      }
+    }
   }
 }

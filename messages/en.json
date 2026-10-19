@@ -96,5 +96,38 @@
     "staff": "Rating for our staff on Booking.com",
     "airport": "from Labuan Bajo airport",
     "direct": "Talk straight to the team, no forms"
+  },
+  "Destinations": {
+    "eyebrow": "The places",
+    "heading": "Where the boat and the road take you",
+    "intro": "Some of the stops on our trips. Each trip visits a different mix, and we confirm the route with you on WhatsApp.",
+    "swipe": "Swipe to see more",
+    "cta": "Tell us which ones you want",
+    "items": {
+      "padar": {
+        "name": "Padar Island",
+        "tag": "Komodo National Park",
+        "text": "A short climb to the viewpoint over three bays, the postcard of Komodo National Park.",
+        "alt": "Viewpoint over the bays and green hills of Padar Island"
+      },
+      "pinkBeach": {
+        "name": "Pink Beach",
+        "tag": "Komodo National Park",
+        "text": "Sand tinted pink by fragments of red coral, with clear water for swimming and snorkelling.",
+        "alt": "Pink Beach shoreline with clear turquoise water"
+      },
+      "kenawa": {
+        "name": "Kenawa Island",
+        "tag": "Lombok–Flores route",
+        "text": "A small, quiet island with a hill to climb and clear water for a swim.",
+        "alt": "Kenawa Island with calm turquoise water and a green hill"
+      },
+      "waeRebo": {
+        "name": "Wae Rebo",
+        "tag": "Flores mountains",
+        "text": "A village of conical houses in the Flores mountains, reached on foot through the forest.",
+        "alt": "Conical thatched houses of Wae Rebo village among the mountains of Flores"
+      }
+    }
   }
 }

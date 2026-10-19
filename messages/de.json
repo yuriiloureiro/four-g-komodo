@@ -96,5 +96,38 @@
     "staff": "Bewertung des Personals auf Booking.com",
     "airport": "vom Flughafen Labuan Bajo",
     "direct": "Direkt mit dem Team schreiben, ohne Formulare"
+  },
+  "Destinations": {
+    "eyebrow": "Die Orte",
+    "heading": "Wohin Boot und Straße Sie bringen",
+    "intro": "Einige der Stationen unserer Reisen. Jede Reise besucht eine andere Auswahl, und die Route bestätigen wir mit Ihnen per WhatsApp.",
+    "swipe": "Wischen für mehr",
+    "cta": "Sagen Sie uns, was Sie sehen möchten",
+    "items": {
+      "padar": {
+        "name": "Insel Padar",
+        "tag": "Komodo-Nationalpark",
+        "text": "Ein kurzer Aufstieg zum Aussichtspunkt über drei Buchten, dem Postkartenmotiv des Komodo-Nationalparks.",
+        "alt": "Aussichtspunkt über Buchten und grüne Hügel der Insel Padar"
+      },
+      "pinkBeach": {
+        "name": "Pink Beach",
+        "tag": "Komodo-Nationalpark",
+        "text": "Der Sand schimmert rosa durch Bruchstücke roter Koralle; klares Wasser zum Schwimmen und Schnorcheln.",
+        "alt": "Küste des Pink Beach mit klarem türkisfarbenem Wasser"
+      },
+      "kenawa": {
+        "name": "Insel Kenawa",
+        "tag": "Route Lombok–Flores",
+        "text": "Eine kleine, ruhige Insel mit einem Hügel zum Besteigen und klarem Wasser zum Baden.",
+        "alt": "Insel Kenawa mit ruhigem türkisfarbenem Wasser und grünem Hügel"
+      },
+      "waeRebo": {
+        "name": "Wae Rebo",
+        "tag": "Berge von Flores",
+        "text": "Ein Dorf mit kegelförmigen Häusern in den Bergen von Flores, zu Fuß durch den Wald erreichbar.",
+        "alt": "Kegelförmige Strohhäuser des Dorfes Wae Rebo in den Bergen von Flores"
+      }
+    }
   }
 }

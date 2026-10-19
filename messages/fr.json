@@ -96,5 +96,38 @@
     "staff": "Note du personnel sur Booking.com",
     "airport": "de l'aéroport de Labuan Bajo",
     "direct": "Écrivez directement à l'équipe, sans formulaire"
+  },
+  "Destinations": {
+    "eyebrow": "Les lieux",
+    "heading": "Là où le bateau et la route vous mènent",
+    "intro": "Quelques-unes des étapes de nos voyages. Chaque voyage propose une combinaison différente, et nous confirmons l'itinéraire avec vous sur WhatsApp.",
+    "swipe": "Faites glisser pour en voir plus",
+    "cta": "Dites-nous lesquels vous voulez voir",
+    "items": {
+      "padar": {
+        "name": "Île de Padar",
+        "tag": "Parc national de Komodo",
+        "text": "Une courte montée jusqu'au point de vue sur trois baies, la carte postale du parc national de Komodo.",
+        "alt": "Point de vue sur les baies et les collines vertes de l'île de Padar"
+      },
+      "pinkBeach": {
+        "name": "Pink Beach",
+        "tag": "Parc national de Komodo",
+        "text": "Un sable aux reflets roses, dû aux fragments de corail rouge, et une eau claire pour nager et faire du snorkeling.",
+        "alt": "Rivage de Pink Beach et eau turquoise limpide"
+      },
+      "kenawa": {
+        "name": "Île de Kenawa",
+        "tag": "Route Lombok–Flores",
+        "text": "Une petite île tranquille, avec une colline à gravir et une eau claire pour se baigner.",
+        "alt": "Île de Kenawa, eau turquoise calme et colline verte"
+      },
+      "waeRebo": {
+        "name": "Wae Rebo",
+        "tag": "Montagnes de Flores",
+        "text": "Un village de maisons coniques dans les montagnes de Flores, atteint à pied à travers la forêt.",
+        "alt": "Maisons coniques au toit de chaume du village de Wae Rebo, dans les montagnes de Flores"
+      }
+    }
   }
 }
