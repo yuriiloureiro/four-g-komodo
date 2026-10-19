@@ -1,3 +1,5 @@
+import type { RoomKey } from "@/data/stay";
+
 // Número do WhatsApp da FOUR-G (formato internacional, só dígitos)
 export const WHATSAPP_NUMBER = "6285338252325";
 
@@ -62,4 +64,21 @@ export function tripInquiryUrl(trip: TripKey, locale: string): string {
   ].join("\n");
 
   return whatsappUrl(message);
+}
+
+// Nomes dos quartos em inglês: a equipe atende em inglês e indonésio,
+// então a mensagem para o WhatsApp é sempre em inglês.
+export const ROOM_LABELS_EN: Record<RoomKey, string> = {
+  double: "Double Room (16 m², shared bathroom)",
+  deluxe: "Deluxe Room (22 m², private bathroom)",
+  superior: "Superior Double Room (26 m², private bathroom)",
+};
+
+// Link do WhatsApp com a mensagem já preenchida para o quarto escolhido.
+export function roomInquiryUrl(room: RoomKey, locale: string): string {
+  return whatsappUrl(
+    `Hi! I'd like to ask about the ${ROOM_LABELS_EN[room]}. ` +
+      `Could you tell me the price and availability? ` +
+      `(Sent from the website, language: ${locale.toUpperCase()})`,
+  );
 }

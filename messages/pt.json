@@ -45,5 +45,49 @@
     "language": "Idioma",
     "openMenu": "Abrir menu",
     "closeMenu": "Fechar menu"
+  },
+  "Stay": {
+    "eyebrow": "Onde dormir",
+    "heading": "Três quartos para voltar depois das ilhas",
+    "intro": "Uma hospedagem em Labuan Bajo com quartos com ar-condicionado e Wi-Fi grátis, a apenas 2 km do aeroporto. Escolha o tamanho ideal para você; confirmamos preço e disponibilidade pelo WhatsApp.",
+    "size": "{size} m²",
+    "bedsRating": "Camas avaliadas com {score} por {count} hóspedes no Booking.com",
+    "rooms": {
+      "double": {
+        "name": "Quarto Duplo",
+        "bed": "1 cama de casal extragrande",
+        "bath": "Banheiro compartilhado",
+        "view": "Vista para uma rua tranquila"
+      },
+      "deluxe": {
+        "name": "Quarto Deluxe",
+        "bed": "Cama de casal ou 2 de solteiro",
+        "bath": "Banheiro privativo com banheira",
+        "view": "Vista da cidade, da varanda"
+      },
+      "superior": {
+        "name": "Quarto Duplo Superior",
+        "bed": "1 cama de casal extragrande",
+        "bath": "Banheiro privativo com banheira",
+        "view": "Vista da cidade, da varanda"
+      }
+    },
+    "features": {
+      "ac": "Ar-condicionado",
+      "wifi": "Wi-Fi grátis",
+      "terrace": "Terraço",
+      "balcony": "Varanda",
+      "seating": "Área de estar",
+      "desk": "Mesa de trabalho",
+      "bathtub": "Banheira"
+    },
+    "extrasTitle": "Para facilitar sua estadia",
+    "extras": {
+      "scooter": "Aluguel de scooter: {scooter} por dia",
+      "laundry": "Lavanderia: {laundry} por kg",
+      "transfer": "Transfers disponíveis, com custo adicional"
+    },
+    "photosHint": "Quer ver o quarto antes? Peça fotos reais pelo WhatsApp.",
+    "book": "Perguntar sobre este quarto"
   }
 }

@@ -45,5 +45,49 @@
     "language": "Language",
     "openMenu": "Open menu",
     "closeMenu": "Close menu"
+  },
+  "Stay": {
+    "eyebrow": "Where you sleep",
+    "heading": "Three rooms to come back to after the islands",
+    "intro": "A homestay in Labuan Bajo with air-conditioned rooms and free Wi-Fi, only 2 km from the airport. Pick the size that suits you; we confirm price and availability on WhatsApp.",
+    "size": "{size} m²",
+    "bedsRating": "Beds rated {score} by {count} guests on Booking.com",
+    "rooms": {
+      "double": {
+        "name": "Double Room",
+        "bed": "1 extra-large double bed",
+        "bath": "Shared bathroom",
+        "view": "Quiet street view"
+      },
+      "deluxe": {
+        "name": "Deluxe Room",
+        "bed": "Double bed or 2 single beds",
+        "bath": "Private bathroom with bathtub",
+        "view": "City view from the balcony"
+      },
+      "superior": {
+        "name": "Superior Double Room",
+        "bed": "1 extra-large double bed",
+        "bath": "Private bathroom with bathtub",
+        "view": "City view from the balcony"
+      }
+    },
+    "features": {
+      "ac": "Air conditioning",
+      "wifi": "Free Wi-Fi",
+      "terrace": "Terrace",
+      "balcony": "Balcony",
+      "seating": "Seating area",
+      "desk": "Desk",
+      "bathtub": "Bathtub"
+    },
+    "extrasTitle": "Make it easier",
+    "extras": {
+      "scooter": "Scooter rental: {scooter} per day",
+      "laundry": "Laundry: {laundry} per kg",
+      "transfer": "Transfers available for an extra fee"
+    },
+    "photosHint": "Want to see the room first? Ask on WhatsApp and we send real photos.",
+    "book": "Ask about this room"
   }
 }
