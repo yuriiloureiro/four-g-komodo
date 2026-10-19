@@ -13,9 +13,14 @@ export default getRequestConfig(async () => {
     notFound();
   }
 
+  // Textos gerais + textos dos passeios (arquivo separado, só do idioma atual)
+  const [common, trips] = await Promise.all([
+    import(`../../messages/${param}.json`),
+    import(`../../messages/trips/${param}.json`),
+  ]);
+
   return {
     locale: param,
-    // Carrega só o arquivo do idioma atual
-    messages: (await import(`../../messages/${param}.json`)).default,
+    messages: { ...common.default, Trips: trips.default },
   };
 });

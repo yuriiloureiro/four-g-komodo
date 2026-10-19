@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Fraunces, DM_Sans } from "next/font/google";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
-import { getTranslations } from "next-intl/server";
+import { getMessages, getTranslations } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import "./globals.css";
 
@@ -49,13 +49,20 @@ export default async function LocaleLayout({
     notFound();
   }
 
+  // Só o que os componentes interativos (cabeçalho e hero) usam vai para o navegador
+  const messages = await getMessages();
+
   return (
     <html
       lang={locale}
       className={`${fraunces.variable} ${dmSans.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <NextIntlClientProvider>{children}</NextIntlClientProvider>
+        <NextIntlClientProvider
+          messages={{ Header: messages.Header, Hero: messages.Hero }}
+        >
+          {children}
+        </NextIntlClientProvider>
       </body>
     </html>
   );

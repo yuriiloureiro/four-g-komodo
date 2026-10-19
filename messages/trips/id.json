@@ -1,0 +1,227 @@
+{
+  "eyebrow": "Paket tur",
+  "heading": "Enam cara mengenal Komodo",
+  "intro": "Open trip bersama pemandu lokal, dari speedboat sehari penuh hingga pelayaran empat hari antara Lombok dan Flores. Harga per orang. Kirim tanggal perjalanan Anda lewat WhatsApp dan kami konfirmasi ketersediaannya.",
+  "from": "Mulai dari",
+  "perPerson": "per orang",
+  "days": "{count} hari",
+  "nights": "{count} malam",
+  "itinerary": "Rencana perjalanan",
+  "prices": "Harga",
+  "included": "Sudah termasuk",
+  "notIncluded": "Belum termasuk",
+  "goodToKnow": "Perlu diketahui",
+  "meals": "Makan",
+  "bookCta": "Tanya paket ini lewat WhatsApp",
+  "pricesNote": "Harga dalam rupiah (IDR). Harga akhir dan ketersediaan dikonfirmasi lewat WhatsApp.",
+  "tiers": {
+    "sharingCabin": "Kabin bersama (4–6 orang)",
+    "privateCabin": "Kabin privat (2 orang, minimal 2)",
+    "sharingCabinPlain": "Kabin bersama",
+    "privateCabinPlain": "Kabin privat",
+    "masterCabin": "Kabin master",
+    "masterBalcony": "Kabin master dengan balkon",
+    "shareDeck": "Dek bersama",
+    "sharedCabinMax4": "Kabin bersama (maks. 4 orang per kabin)",
+    "sharedCabinAc": "Kabin bersama ber-AC",
+    "privateCabinMax2": "Kabin privat (maks. 2 orang per kabin)",
+    "privateCabinAc": "Kabin privat ber-AC (maks. 2 orang)"
+  },
+  "boats": {
+    "standardBoat": "Kapal standar",
+    "semiPhinisi": "Semi Phinisi"
+  },
+  "items": {
+    "komodo2d1n": {
+      "name": "Komodo 2 hari / 1 malam",
+      "tagline": "Rute klasik Komodo dengan kapal bersama: matahari terbit di Padar, Pink Beach, komodo, dan pari manta.",
+      "highlights": ["Kelelawar terbang saat senja", "Trekking matahari terbit di Padar", "Snorkeling di Pink Beach", "Komodo"],
+      "departures": "Keberangkatan setiap hari, dikonfirmasi lewat WhatsApp.",
+      "imageAlt": "Kapal kayu berlayar saat senja di depan Labuan Bajo",
+      "itinerary": [
+        {
+          "label": "Hari 1",
+          "title": "Labuan Bajo – Pulau Kelor – Pantai Manjarite – Pulau Kalong",
+          "meals": "Makan siang, makan malam",
+          "summary": "Penjemputan di lobi hotel atau Bandara Komodo antara pukul 09.30 dan 10.30, lalu naik mobil bersama ke pelabuhan. Kapal berlayar antara pukul 11.00 dan 12.00. Trekking dan snorkeling di Pulau Kelor, makan siang di kapal, lalu snorkeling lagi di Pantai Manjarite. Sore hari berlayar ke Pulau Kalong untuk melihat matahari terbenam dan ribuan kelelawar terbang keluar dari hutan bakau. Makan malam dan menginap di kapal."
+        },
+        {
+          "label": "Hari 2",
+          "title": "Pulau Padar – Pink Beach – Pulau Komodo – Manta Point – Labuan Bajo",
+          "meals": "Sarapan di kapal",
+          "summary": "Trekking pagi-pagi ke puncak Pulau Padar untuk melihat matahari terbit. Sarapan di kapal, lalu snorkeling dan bersantai di Pink Beach. Trekking di Pulau Komodo untuk melihat komodo dan satwa lainnya. Snorkeling bersama pari manta di Manta Point, lalu berlayar kembali ke Labuan Bajo, tempat tur berakhir."
+        }
+      ],
+      "includes": ["Antar-jemput", "4 kali makan", "Pemandu berbahasa Inggris", "Peralatan snorkeling", "Air mineral", "Kopi dan teh di kapal"],
+      "excludes": ["Semua tiket masuk ({entrance} per orang)", "Tip dan pengeluaran pribadi"],
+      "notes": ["Pari manta tidak dijamin terlihat. Tergantung hari."]
+    },
+    "komodo3d2n": {
+      "name": "Komodo 3 hari / 2 malam",
+      "tagline": "Lebih banyak waktu di atas air: dua malam di kapal, penyu, taman karang, dan ritme yang lebih santai. Pilih kapal standar atau semi Phinisi.",
+      "highlights": ["Dua malam di kapal", "Trekking matahari terbit di Padar", "Komodo", "Penyu dan taman karang"],
+      "departures": "Keberangkatan setiap hari, dikonfirmasi lewat WhatsApp.",
+      "imageAlt": "Pemandangan dari puncak Pulau Padar ke arah teluk-teluknya yang melengkung",
+      "itinerary": [
+        {
+          "label": "Hari 1",
+          "title": "Labuan Bajo – Pulau Kelor – Pantai Manjarite – Pulau Kalong",
+          "meals": "Makan siang, makan malam",
+          "summary": "Penjemputan di lobi hotel atau Bandara Komodo antara pukul 09.30 dan 10.30, lalu naik mobil bersama ke pelabuhan. Kapal berlayar antara pukul 11.00 dan 12.00. Trekking dan snorkeling di Pulau Kelor, makan siang di kapal, lalu snorkeling lagi di Pantai Manjarite. Sore hari berlayar ke Pulau Kalong untuk melihat matahari terbenam dan kelelawar terbang. Makan malam dan menginap di kapal."
+        },
+        {
+          "label": "Hari 2",
+          "title": "Pulau Padar – Pink Beach – Pulau Komodo – Taka Makassar – Manta Point – Siaba",
+          "meals": "Sarapan, makan siang, makan malam",
+          "summary": "Trekking pagi-pagi ke puncak Pulau Padar untuk melihat matahari terbit. Sarapan di kapal, lalu snorkeling di air sebening kristal dan bersantai di Pink Beach. Trekking di Pulau Komodo untuk melihat komodo dan satwa lainnya. Makan siang di kapal di Taka Makassar. Snorkeling bersama pari manta di Manta Point, lalu berlayar ke Siaba untuk makan malam dan menginap."
+        },
+        {
+          "label": "Hari 3",
+          "title": "Siaba – Sebayur – Labuan Bajo",
+          "meals": "Sarapan, makan siang",
+          "summary": "Snorkeling untuk melihat penyu dan taman karang yang indah, lalu sarapan. Berlayar ke Sebayur untuk snorkeling terakhir dan makan siang, kemudian kembali ke Labuan Bajo, tempat tur berakhir."
+        }
+      ],
+      "includes": ["Antar-jemput", "7 kali makan", "Pemandu berbahasa Inggris", "Peralatan snorkeling", "Air mineral", "Kopi dan teh di kapal"],
+      "excludes": ["Semua tiket masuk ({entrance} per orang)", "Tip dan pengeluaran pribadi"],
+      "notes": ["Pari manta tidak dijamin terlihat. Tergantung hari."]
+    },
+    "fullDay": {
+      "name": "Komodo sehari penuh dengan speedboat",
+      "tagline": "Enam tempat terbaik di Taman Nasional Komodo dalam satu hari, dengan penjemputan di hotel dan makan siang kotak.",
+      "highlights": ["Trekking di Padar", "Pink Beach", "Komodo", "Manta Point"],
+      "departures": "Keberangkatan setiap hari, dikonfirmasi lewat WhatsApp.",
+      "imageAlt": "Pink Beach di Taman Nasional Komodo",
+      "itinerary": [
+        { "label": "Pagi-pagi", "title": "Penjemputan di hotel (sekitar pukul 06.00–06.40)" },
+        { "label": "08:00", "title": "Trekking di Pulau Padar" },
+        { "label": "10:00", "title": "Snorkeling dan bersantai di Pink Beach" },
+        { "label": "12:00", "title": "Trekking di Pulau Komodo" },
+        { "label": "13:30", "title": "Snorkeling di Taka Makassar" },
+        { "label": "14:00", "title": "Snorkeling di Manta Point" },
+        { "label": "15:30", "title": "Pulau Kanawa atau Siaba" },
+        { "label": "16:30", "title": "Kembali ke Labuan Bajo" }
+      ],
+      "includes": ["Antar-jemput", "Makan siang kotak", "Pemandu berbahasa Inggris", "Air mineral", "Peralatan snorkeling", "Pelampung"],
+      "excludes": ["Tiket masuk Taman Nasional Komodo (wisatawan asing {entranceForeign} per orang, warga lokal {entranceLocal} per orang)", "Tip dan pengeluaran pribadi"]
+    },
+    "lombokFlores": {
+      "name": "Lombok ke Flores, 4 hari / 3 malam",
+      "tagline": "Pelayaran dari Senggigi ke Labuan Bajo melalui Sumbawa dan Komodo: hiu paus (kalau beruntung), komodo, dan Padar.",
+      "highlights": ["Matahari terbenam di Pulau Kenawa", "Snorkeling dengan hiu paus (tidak dijamin)", "Komodo", "Panorama Padar"],
+      "departures": "Keberangkatan setiap Senin, Rabu, dan Sabtu.",
+      "imageAlt": "Pulau Kenawa, pulau kecil berwarna hijau di dekat Lombok",
+      "itinerary": [
+        {
+          "label": "Hari 1",
+          "title": "Senggigi – Pelabuhan Kayangan – Pulau Kenawa",
+          "meals": "Makan siang, makan malam",
+          "summary": "Berangkat dari Senggigi sekitar pukul 11.00 naik bus ke Pelabuhan Kayangan (tiba sekitar pukul 14.30). Makan siang di kapal sekitar pukul 15.00, lalu berlayar ke Pulau Kenawa dan trekking ringan ke puncak untuk melihat matahari terbenam. Pelayaran malam ke Teluk Salah. Menginap di kapal."
+        },
+        {
+          "label": "Hari 2",
+          "title": "Teluk Salah – Hiu paus",
+          "meals": "Sarapan, makan siang, makan malam",
+          "summary": "Snorkeling di pagi hari di Teluk Salah untuk mencoba melihat hiu paus (tidak dijamin, tergantung hari). Setelah itu berlayar sekitar 18 jam tanpa berhenti menuju Pulau Komodo, tiba sekitar pukul 06.00 keesokan harinya."
+        },
+        {
+          "label": "Hari 3",
+          "title": "Pulau Komodo – Long Pink Beach – Pulau Padar",
+          "meals": "Sarapan, makan siang, makan malam",
+          "summary": "Berjalan menyusuri hutan di Pulau Komodo untuk melihat komodo dan satwa lainnya. Berlayar ke Long Pink Beach untuk snorkeling. Sore hari trekking ke puncak Pulau Padar untuk menikmati panorama, lalu kembali ke kapal untuk bermalam."
+        },
+        {
+          "label": "Hari 4",
+          "title": "Pantai Manjarite – Pulau Kelor – Pelabuhan Labuan Bajo",
+          "meals": "Sarapan, makan siang",
+          "summary": "Setelah sarapan, berlayar ke Manjarite untuk snorkeling (penyu mungkin terlihat, tidak dijamin). Lalu Pulau Kelor: berjalan 7 menit ke titik pandang, snorkeling, dan bersantai di pantai (kalau beruntung, anak hiu di dekat tepi pantai, tidak dijamin). Perjalanan berakhir di Pelabuhan Labuan Bajo sekitar pukul 14.00. Bandara berjarak 10 menit dari pelabuhan dengan taksi."
+        }
+      ],
+      "extras": [
+        {
+          "title": "Titik kumpul",
+          "text": "Kantor di Senggigi pukul 10.30, dengan sarapan gratis. Penjemputan: Gili mulai pukul 07.30, Bangsal mulai pukul 08.00, Senggigi mulai pukul 09.30. Penjemputan di Kuta Lombok dikenai biaya tambahan {kutaPickup} per orang dan dimulai pukul 08.00."
+        },
+        {
+          "title": "Di kapal",
+          "items": ["Peralatan snorkeling (tanpa fin)", "Kasur, bantal, dan selimut", "Cool box", "Radio, GPS, dan AIS", "Loker untuk barang berharga", "Toilet dan dapur bersama", "Air panas", "Pelampung untuk semua, rakit penyelamat, dan ring buoy", "Listrik untuk mengisi daya ponsel", "Perahu kecil untuk ke pantai"]
+        },
+        {
+          "title": "Yang perlu dibawa",
+          "items": ["Handuk", "Pakaian renang", "Tabir surya", "Uang tunai", "Sepatu trekking", "Camilan", "Minuman pilihan Anda"]
+        }
+      ],
+      "includes": ["3 malam di kapal", "Makan selama perjalanan", "Air minum, kopi, dan teh", "Tiket masuk Taman Nasional Komodo", "Pemandu wisata berbahasa Inggris", "Peralatan snorkeling (masker dan snorkel, tanpa fin)", "Tiket kapal dari Gili T dan Gili Air", "Antar dari Bangsal, Senggigi, dan Mataram"],
+      "excludes": ["Hotel di Lombok atau Labuan Bajo", "Minuman (beralkohol dan soda) dan camilan", "Asuransi perjalanan", "Antar ke hotel Anda atau bandara di Labuan Bajo", "Handuk", "Pengeluaran pribadi"],
+      "notes": ["Hiu paus, penyu, dan anak hiu tidak dijamin terlihat. Tergantung hari."]
+    },
+    "floresLombok": {
+      "name": "Flores ke Lombok, 4 hari / 3 malam",
+      "tagline": "Pelayaran ke arah sebaliknya: Kelor, Padar, dan Komodo dulu, lalu lanjut ke Moyo, Medang, dan Kenawa.",
+      "highlights": ["Trekking matahari terbit di Padar", "Komodo", "Berenang di air terjun Pulau Moyo", "Matahari terbit di Kenawa"],
+      "departures": "Keberangkatan setiap Rabu, Jumat, dan Minggu.",
+      "imageAlt": "Terumbu karang dengan ikan warna-warni saat snorkeling",
+      "itinerary": [
+        {
+          "label": "Hari 1",
+          "title": "Labuan Bajo – Pulau Kelor – Manjarite – Long Pink Beach",
+          "meals": "Makan siang, makan malam",
+          "summary": "Berkumpul di kantor Labuan Bajo. Pulau Kelor: berjalan 7 sampai 12 menit ke titik pandang, lalu bersantai di pantai atau snorkeling. Snorkeling di Manjarite (terumbu karang, ikan kecil, dan penyu kalau beruntung) dan di Long Pink Beach. Berlayar ke teluk Pulau Padar dan menginap di kapal."
+        },
+        {
+          "label": "Hari 2",
+          "title": "Pulau Padar – Pink Beach – Pulau Komodo – Manta Point – Pelayaran malam",
+          "meals": "Sarapan, makan siang, makan malam",
+          "summary": "Mulai trekking di Padar pukul 05.30 untuk melihat matahari terbit dan pemandangannya. Snorkeling di Pink Beach. Berjalan di Pulau Komodo untuk melihat komodo, babi hutan, rusa Timor, dan lainnya. Snorkeling di Manta Point (pari manta tidak dijamin terlihat). Setelah itu 15 sampai 17 jam pelayaran malam menuju Pulau Moyo."
+        },
+        {
+          "label": "Hari 3",
+          "title": "Pulau Moyo – Pulau Medang",
+          "summary": "Berjalan 25 menit ke air terjun dan berenang di kolam alaminya, lalu snorkeling. Satu pemberhentian snorkeling lagi di Pulau Medang. Menikmati matahari terbenam dari kapal dalam perjalanan ke Pulau Kenawa."
+        },
+        {
+          "label": "Hari 4",
+          "title": "Pulau Kenawa – Pelabuhan Kayangan – Mataram – Senggigi – Bangsal",
+          "summary": "Mendaki bukit kecil di Pulau Kenawa sebentar untuk melihat matahari terbit. Berlayar ke Pelabuhan Kayangan (tiba sekitar pukul 09.00 atau 10.00). Bus gratis mengantar Anda ke Mataram, Senggigi, atau Bangsal."
+        }
+      ],
+      "extras": [
+        {
+          "title": "Titik kumpul",
+          "text": "Berkumpul di kantor Labuan Bajo pada pagi hari. Jam pastinya dikonfirmasi lewat WhatsApp. Penjemputan dari hotel Anda di Labuan Bajo sudah termasuk."
+        },
+        {
+          "title": "Keselamatan di kapal",
+          "items": ["Pelampung untuk semua", "Dua rakit penyelamat", "Radio", "GPS dan navigasi", "Sekoci"]
+        }
+      ],
+      "includes": ["3 malam di kapal", "Tiket masuk Taman Nasional Komodo", "Makan selama perjalanan", "Air minum, kopi, dan teh", "Pemandu wisata berbahasa Inggris", "Bus ke Mataram, Senggigi, dan Pelabuhan Bangsal", "Penjemputan dari hotel Anda di Labuan Bajo", "Masker dan snorkel (tanpa fin)"],
+      "excludes": ["Pengeluaran pribadi", "Asuransi perjalanan", "Tiket pesawat pulang", "Akomodasi", "Tip"],
+      "notes": ["Pari manta tidak dijamin terlihat. Tergantung hari."]
+    },
+    "waeRebo": {
+      "name": "Desa Wae Rebo, 2 hari / 1 malam",
+      "tagline": "Trekking ke rumah-rumah berbentuk kerucut di Wae Rebo, di ketinggian pegunungan Flores, dengan menginap semalam di desa.",
+      "highlights": ["Trekking menembus hutan (sekitar 2,5 sampai 3 jam)", "Upacara penyambutan di rumah utama", "Menginap di bangunan penginapan desa", "Makan malam bersama dengan masakan lokal"],
+      "departures": "Keberangkatan setiap hari, dikonfirmasi lewat WhatsApp.",
+      "priceNote": "Per orang, dengan minimal 2 orang.",
+      "imageAlt": "Rumah adat berbentuk kerucut di Desa Wae Rebo di pegunungan",
+      "itinerary": [
+        {
+          "label": "Hari 1",
+          "title": "Labuan Bajo – Desa Denge – Wae Rebo",
+          "meals": "Makan siang, makan malam",
+          "summary": "Berangkat dari Labuan Bajo pukul 07.00 untuk perjalanan darat yang panjang ke Desa Dintor. Berhenti makan siang, lalu naik motor ke awal jalur trekking. Trekking sekitar 2,5 sampai 3 jam menuju desa. Setibanya di sana, kepala desa mengadakan upacara penyambutan di rumah utama, lalu Anda check-in di penginapan desa. Makan malam bersama pukul 19.00 dengan semua tamu dan masakan lokal, lalu waktu bebas."
+        },
+        {
+          "label": "Hari 2",
+          "title": "Wae Rebo – Labuan Bajo",
+          "meals": "Sarapan, makan siang",
+          "summary": "Sarapan bersama pukul 07.00, lalu berjalan menembus hutan kembali ke awal jalur trekking. Motor mengantar Anda ke Dintor, lalu perjalanan mobil kembali ke Labuan Bajo dengan makan siang di Lembor. Setibanya di sana, check-in di hotel Anda. Makan malam dengan biaya sendiri."
+        }
+      ],
+      "includes": ["Mobil sewa pribadi dengan sopir", "Makan selama perjalanan", "Pemandu berbahasa Inggris", "Ojek motor dari Denge ke awal jalur trekking", "Semua tiket masuk", "Satu malam di penginapan Wae Rebo", "Air mineral"],
+      "excludes": ["Makan malam hari ke-2 di Labuan Bajo"]
+    }
+  }
+}

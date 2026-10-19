@@ -53,3 +53,13 @@ export function tripPlanUrl({ trip, guests, date, locale }: TripPlan): string {
 
   return whatsappUrl(message);
 }
+// Link do botão de cada passeio: mensagem curta em inglês citando o passeio
+export function tripInquiryUrl(trip: TripKey, locale: string): string {
+  const message = [
+    "Hello FOUR-G team! I'd like to know more about this trip:",
+    `Trip: ${TRIP_LABELS_EN[trip]}`,
+    `(Sent from the website, language: ${locale.toUpperCase()})`,
+  ].join("\n");
+
+  return whatsappUrl(message);
+}
