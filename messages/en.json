@@ -189,5 +189,25 @@
     },
     "more": "Still have a question?",
     "cta": "Ask on WhatsApp"
+  },
+  "Contact": {
+    "eyebrow": "Find us",
+    "heading": "Come say hello in Labuan Bajo",
+    "intro": "We are a short ride from the airport and a good base for the islands. The quickest way to reach us is WhatsApp.",
+    "address": "Address",
+    "whatsapp": "WhatsApp",
+    "cta": "Chat on WhatsApp",
+    "airport": "About 2 km from Labuan Bajo airport",
+    "mapTitle": "Open in Google Maps",
+    "mapHint": "Directions, photos and reviews on Google Maps."
+  },
+  "Footer": {
+    "tagline": "Home stay and boat trips in Labuan Bajo, Flores, Indonesia.",
+    "nav": "Explore",
+    "contactTitle": "Contact",
+    "license": "License no.",
+    "illustrative": "Some photos on this website are illustrative.",
+    "rights": "All rights reserved.",
+    "credit": "Website by"
   }
 }

@@ -189,5 +189,25 @@
     },
     "more": "Masih ada pertanyaan?",
     "cta": "Tanya lewat WhatsApp"
+  },
+  "Contact": {
+    "eyebrow": "Temukan kami",
+    "heading": "Mampir ke kami di Labuan Bajo",
+    "intro": "Kami hanya beberapa menit dari bandara dan menjadi basis yang nyaman untuk menjelajah pulau. Cara tercepat menghubungi kami adalah lewat WhatsApp.",
+    "address": "Alamat",
+    "whatsapp": "WhatsApp",
+    "cta": "Chat lewat WhatsApp",
+    "airport": "Sekitar 2 km dari bandara Labuan Bajo",
+    "mapTitle": "Buka di Google Maps",
+    "mapHint": "Petunjuk arah, foto, dan ulasan di Google Maps."
+  },
+  "Footer": {
+    "tagline": "Homestay dan trip perahu di Labuan Bajo, Flores, Indonesia.",
+    "nav": "Jelajahi",
+    "contactTitle": "Kontak",
+    "license": "No. izin",
+    "illustrative": "Beberapa foto di situs ini hanya ilustrasi.",
+    "rights": "Hak cipta dilindungi.",
+    "credit": "Situs dibuat oleh"
   }
 }
