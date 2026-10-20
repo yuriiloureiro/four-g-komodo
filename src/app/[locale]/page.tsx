@@ -10,6 +10,7 @@ import { Contact } from "@/components/sections/Contact";
 import { Footer } from "@/components/layout/Footer";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { FloatingWhatsApp } from "@/components/layout/FloatingWhatsApp";
+import { RevealOnScroll } from "@/components/layout/RevealOnScroll";
 
 export default function HomePage() {
   return (
@@ -28,6 +29,7 @@ export default function HomePage() {
       </main>
       <Footer />
       <FloatingWhatsApp />
+      <RevealOnScroll />
     </>
   );
 }
