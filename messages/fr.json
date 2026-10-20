@@ -149,5 +149,45 @@
       }
     },
     "cta": "Commencer sur WhatsApp"
+  },
+  "Faq": {
+    "eyebrow": "Bon à savoir",
+    "heading": "Les questions qu'on nous pose souvent",
+    "items": {
+      "airport": {
+        "q": "Le homestay est-il proche de l'aéroport ?",
+        "a": "Oui, à environ 2 km de l'aéroport de Labuan Bajo. Des transferts sont possibles avec supplément ; demandez-nous au moment de réserver."
+      },
+      "book": {
+        "q": "Comment réserver ?",
+        "a": "Envoyez-nous un message sur WhatsApp avec vos dates et le nombre de voyageurs. Nous répondons avec le prix et les disponibilités, puis convenons des détails avec vous. Pas de formulaire ni de compte."
+      },
+      "prices": {
+        "q": "Les prix des voyages sont-ils par personne ?",
+        "a": "Oui. Les prix sont par personne, en roupies indonésiennes (IDR). Le prix final et les disponibilités vous sont confirmés sur WhatsApp."
+      },
+      "included": {
+        "q": "Qu'est-ce qui est inclus dans les voyages ?",
+        "a": "Chaque voyage a une section itinéraire et prix qui détaille ce qui est inclus ou non. Si quelque chose n'est pas clair, demandez-nous sur WhatsApp avant de décider."
+      },
+      "rooms": {
+        "q": "Les chambres ont-elles la climatisation, le Wi-Fi et une salle de bain privée ?",
+        "a": "Les trois chambres ont la climatisation et le Wi-Fi gratuit. Les chambres Deluxe et Supérieure ont une salle de bain privative avec baignoire. La chambre double a une salle de bain partagée."
+      },
+      "extras": {
+        "q": "Puis-je louer un scooter ou faire laver mon linge ?",
+        "a": "Oui. La location de scooter coûte {scooter} par jour et la blanchisserie {laundry} le kg."
+      },
+      "languages": {
+        "q": "Quelles langues parle l'équipe ?",
+        "a": "L'anglais et l'indonésien. Ce site existe aussi en espagnol, portugais, allemand et français, mais il vaut mieux écrire sur WhatsApp en anglais ou en indonésien."
+      },
+      "season": {
+        "q": "Quelle est la meilleure période pour visiter Komodo ?",
+        "a": "La mer est généralement plus calme en saison sèche, environ d'avril à décembre. Donnez-nous vos dates sur WhatsApp et nous vous dirons à quoi vous attendre."
+      }
+    },
+    "more": "Une autre question ?",
+    "cta": "Demander sur WhatsApp"
   }
 }
