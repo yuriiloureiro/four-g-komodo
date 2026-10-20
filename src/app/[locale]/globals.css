@@ -111,3 +111,72 @@ h3 {
     animation: rise 700ms cubic-bezier(0.22, 1, 0.36, 1) 360ms both;
   }
 }
+
+/* ===== Rota: linha tracejada que se desenha ao rolar ===== */
+/* Estado base = rota inteira desenhada e acesa (navegadores sem suporte e
+   quem prefere menos movimento veem isso). A animação só entra por cima. */
+.route-seg {
+  position: absolute;
+  left: 13px;
+  top: 1.125rem; /* centro da bolinha */
+  width: 2px;
+  height: 100%; /* até o centro da próxima bolinha */
+  background: rgb(233 216 180 / 0.25);
+  /* a máscara transforma a linha cheia em tracejada */
+  -webkit-mask-image: repeating-linear-gradient(
+    to bottom,
+    #000 0 8px,
+    transparent 8px 14px
+  );
+  mask-image: repeating-linear-gradient(
+    to bottom,
+    #000 0 8px,
+    transparent 8px 14px
+  );
+}
+.route-seg-fill {
+  position: absolute;
+  inset: 0;
+  background: var(--color-orange, #f28c38);
+  transform-origin: top;
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .route-seg-fill {
+      animation: route-draw linear both;
+      animation-timeline: view();
+      animation-range: entry 20% cover 50%;
+    }
+    .route-dot {
+      animation: route-dot-on linear both;
+      animation-timeline: view();
+      animation-range: cover 22% cover 38%;
+    }
+    .route-body {
+      animation: route-body-on linear both;
+      animation-timeline: view();
+      animation-range: cover 20% cover 40%;
+    }
+  }
+}
+
+@keyframes route-draw {
+  from {
+    transform: scaleY(0);
+  }
+}
+@keyframes route-dot-on {
+  from {
+    background-color: var(--color-deep, #0f2f33);
+    border-color: rgb(233 216 180 / 0.4);
+    color: var(--color-sand, #e9d8b4);
+    transform: scale(0.8);
+  }
+}
+@keyframes route-body-on {
+  from {
+    opacity: 0.35;
+    transform: translateY(0.75rem);
+  }
+}

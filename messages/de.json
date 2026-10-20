@@ -215,5 +215,33 @@
     "text": "Die gesuchte Seite existiert nicht oder wurde verschoben. Zurück auf Kurs.",
     "home": "Zur Startseite",
     "whatsapp": "Per WhatsApp schreiben"
+  },
+  "Route": {
+    "eyebrow": "Die Route",
+    "heading": "Eine klassische Komodo-Route, Stopp für Stopp",
+    "intro": "Die Inseln, die Sie auf den meisten Komodo-Bootstouren sehen, in der Reihenfolge, in der wir sie meist besuchen. Jede Tour hat ihre eigene Route; den genauen Ablauf finden Sie in der jeweiligen Tourkarte.",
+    "stops": {
+      "labuanBajo": {
+        "name": "Labuan Bajo",
+        "text": "Hier beginnt alles. Wir holen Sie im Hotel oder am Flughafen ab und fahren zum Hafen."
+      },
+      "kelorKalong": {
+        "name": "Inseln Kelor und Kalong",
+        "text": "Eine kurze Wanderung und Schnorcheln bei Kelor, dann Sonnenuntergang bei Kalong, wenn Tausende Flughunde die Mangroven verlassen."
+      },
+      "padar": {
+        "name": "Insel Padar",
+        "text": "Eine Wanderung vor Sonnenaufgang zum Gipfel, um die Sonne über drei Buchten aufgehen zu sehen."
+      },
+      "pinkBeach": {
+        "name": "Pink Beach",
+        "text": "Frühstück an Bord, danach Schnorcheln und Ausruhen auf dem rosa schimmernden Sand."
+      },
+      "komodo": {
+        "name": "Insel Komodo",
+        "text": "Ein Spaziergang durch den Park, um Komodowarane und andere Tiere zu sehen."
+      }
+    },
+    "cta": "Nach einer Route fragen"
   }
 }

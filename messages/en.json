@@ -215,5 +215,33 @@
     "text": "The page you are looking for does not exist or has moved. Let's get you back on course.",
     "home": "Back to home",
     "whatsapp": "Chat on WhatsApp"
+  },
+  "Route": {
+    "eyebrow": "The route",
+    "heading": "A classic Komodo route, stop by stop",
+    "intro": "The islands you will see on most Komodo boat trips, in the order we usually visit them. Each trip has its own route; the exact itinerary is on each trip card.",
+    "stops": {
+      "labuanBajo": {
+        "name": "Labuan Bajo",
+        "text": "Where everything starts. We pick you up at your hotel or at the airport and head to the harbour."
+      },
+      "kelorKalong": {
+        "name": "Kelor and Kalong islands",
+        "text": "A short hike and snorkelling on Kelor, then sunset on Kalong, when thousands of bats leave the mangroves."
+      },
+      "padar": {
+        "name": "Padar Island",
+        "text": "A pre-dawn hike to the top to watch the sun rise over three bays."
+      },
+      "pinkBeach": {
+        "name": "Pink Beach",
+        "text": "Breakfast on board, then snorkelling and rest on the pink-tinted sand."
+      },
+      "komodo": {
+        "name": "Komodo Island",
+        "text": "A walk through the park to see Komodo dragons and other animals."
+      }
+    },
+    "cta": "Ask about a route"
   }
 }

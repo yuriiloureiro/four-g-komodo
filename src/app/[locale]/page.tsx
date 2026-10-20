@@ -11,6 +11,7 @@ import { Footer } from "@/components/layout/Footer";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { FloatingWhatsApp } from "@/components/layout/FloatingWhatsApp";
 import { RevealOnScroll } from "@/components/layout/RevealOnScroll";
+import { Route } from "@/components/sections/Route";
 
 export default function HomePage() {
   return (
@@ -23,6 +24,7 @@ export default function HomePage() {
         <Trips />
         <Stay />
         <Destinations />
+        <Route />
         <HowToBook />
         <Faq />
         <Contact />
