@@ -41,7 +41,7 @@ export function TripCard({ trip }: { trip: Trip }) {
 
   return (
     <article className="flex flex-col overflow-hidden rounded-3xl bg-paper shadow-sm">
-      <div className="relative aspect-[4/3] bg-deep">
+      <div className="relative aspect-[4/3] overflow-hidden bg-deep">
         <Image
           src={trip.image}
           alt={t(`${base}.imageAlt`)}

@@ -65,3 +65,166 @@ h3 {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ===== Movimento ===== */
+
+/* Entrada suave ao rolar. Só esconde os elementos quando o JS marca <html data-reveal="on">
+   e a pessoa não pediu "reduzir movimento". */
+@media (prefers-reduced-motion: no-preference) {
+  html[data-reveal="on"] .reveal {
+    transition:
+      opacity 700ms cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0ms),
+      transform 700ms cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0ms),
+      translate 300ms ease,
+      box-shadow 300ms ease;
+  }
+  html[data-reveal="on"] .reveal:not(.is-visible) {
+    opacity: 0;
+    transform: translateY(1.5rem);
+  }
+
+  /* Abertura da capa: textos e formulário sobem em sequência (só CSS, ao carregar) */
+  @keyframes rise {
+    from {
+      opacity: 0;
+      transform: translateY(1.25rem);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+    }
+  }
+  main > section:first-of-type .max-w-4xl > * {
+    animation: rise 700ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  main > section:first-of-type .max-w-4xl > :nth-child(1) {
+    animation-delay: 60ms;
+  }
+  main > section:first-of-type .max-w-4xl > :nth-child(2) {
+    animation-delay: 140ms;
+  }
+  main > section:first-of-type .max-w-4xl > :nth-child(3) {
+    animation-delay: 220ms;
+  }
+  main > section:first-of-type .max-w-4xl > :nth-child(4) {
+    animation-delay: 300ms;
+  }
+  main > section:first-of-type form {
+    animation: rise 700ms cubic-bezier(0.22, 1, 0.36, 1) 360ms both;
+  }
+}
+
+/* ===== Rota: linha tracejada que se desenha ao rolar ===== */
+/* Estado base = rota inteira desenhada e acesa (navegadores sem suporte e
+   quem prefere menos movimento veem isso). A animação só entra por cima. */
+.route-seg {
+  position: absolute;
+  left: 13px;
+  top: 1.125rem; /* centro da bolinha */
+  width: 2px;
+  height: 100%; /* até o centro da próxima bolinha */
+  background: rgb(15 47 51 / 0.2);
+  /* a máscara transforma a linha cheia em tracejada */
+  -webkit-mask-image: repeating-linear-gradient(
+    to bottom,
+    #000 0 8px,
+    transparent 8px 14px
+  );
+  mask-image: repeating-linear-gradient(
+    to bottom,
+    #000 0 8px,
+    transparent 8px 14px
+  );
+}
+.route-seg-fill {
+  position: absolute;
+  inset: 0;
+  background: var(--color-orange, #f28c38);
+  transform-origin: top;
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .route-seg-fill {
+      animation: route-draw linear both;
+      animation-timeline: view();
+      animation-range: entry 20% cover 50%;
+    }
+    .route-dot {
+      animation: route-dot-on linear both;
+      animation-timeline: view();
+      animation-range: cover 22% cover 38%;
+    }
+    .route-body {
+      animation: route-body-on linear both;
+      animation-timeline: view();
+      animation-range: cover 20% cover 40%;
+    }
+  }
+}
+
+@keyframes route-draw {
+  from {
+    transform: scaleY(0);
+  }
+}
+@keyframes route-dot-on {
+  from {
+    background-color: var(--color-sand, #e9d8b4);
+    border-color: rgb(15 47 51 / 0.3);
+    color: rgb(15 47 51 / 0.5);
+    transform: scale(0.8);
+  }
+}
+@keyframes route-body-on {
+  from {
+    opacity: 0.35;
+    transform: translateY(0.75rem);
+  }
+}
+
+/* ===== Desenhos decorativos: deslizam devagar enquanto a seção passa ===== */
+/* Usa a propriedade "translate" (separada de "transform") para não brigar com outros efeitos. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .decor {
+      animation: decor-drift linear both;
+      animation-timeline: view();
+      animation-range: cover 0% cover 100%;
+    }
+  }
+}
+@keyframes decor-drift {
+  from {
+    translate: 0 2.5rem;
+  }
+  to {
+    translate: 0 -2.5rem;
+  }
+}
+
+/* ===== Micro-interações ===== */
+
+/* Mouse: card sobe um pouco, ganha sombra, e a foto do passeio dá um zoom lento.
+   "translate" é separado de "transform", então não atrapalha a entrada ao rolar. */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  #trips article:hover,
+  #stay > div > ul > li:hover {
+    translate: 0 -0.25rem;
+    box-shadow: 0 18px 40px -18px rgb(15 47 51 / 0.35);
+  }
+  #trips article img {
+    transition: transform 900ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  #trips article:hover img {
+    transform: scale(1.05);
+  }
+}
+
+/* Toque: o cabeçalho "Roteiro · Preços" confirma o toque com um fundo suave */
+#trips summary {
+  transition: background-color 150ms ease;
+}
+#trips summary:active {
+  background-color: rgb(15 47 51 / 0.06);
+}

@@ -215,5 +215,33 @@
     "text": "La página que buscas no existe o cambió de lugar. Volvamos al rumbo.",
     "home": "Volver al inicio",
     "whatsapp": "Escribir por WhatsApp"
+  },
+  "Route": {
+    "eyebrow": "La ruta",
+    "heading": "Una ruta clásica por Komodo, parada a parada",
+    "intro": "Las islas que verás en la mayoría de los viajes en barco por Komodo, en el orden en que solemos visitarlas. Cada viaje tiene su propia ruta; el itinerario exacto está en la ficha de cada viaje.",
+    "stops": {
+      "labuanBajo": {
+        "name": "Labuan Bajo",
+        "text": "Donde empieza todo. Te recogemos en tu hotel o en el aeropuerto y vamos hacia el puerto."
+      },
+      "kelorKalong": {
+        "name": "Islas Kelor y Kalong",
+        "text": "Una caminata corta y snorkel en Kelor, y la puesta de sol en Kalong, cuando miles de murciélagos salen de los manglares."
+      },
+      "padar": {
+        "name": "Isla Padar",
+        "text": "Una caminata antes del amanecer hasta la cima para ver salir el sol sobre tres bahías."
+      },
+      "pinkBeach": {
+        "name": "Pink Beach",
+        "text": "Desayuno a bordo y después snorkel y descanso sobre la arena de tono rosado."
+      },
+      "komodo": {
+        "name": "Isla Komodo",
+        "text": "Un paseo por el parque para ver los dragones de Komodo y otros animales."
+      }
+    },
+    "cta": "Pregunta por una ruta"
   }
 }

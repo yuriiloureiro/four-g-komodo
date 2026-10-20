@@ -215,5 +215,33 @@
     "text": "Halaman yang Anda cari tidak ada atau sudah dipindahkan. Mari kembali ke jalur.",
     "home": "Kembali ke beranda",
     "whatsapp": "Chat lewat WhatsApp"
+  },
+  "Route": {
+    "eyebrow": "Rute",
+    "heading": "Rute klasik Komodo, pemberhentian demi pemberhentian",
+    "intro": "Pulau-pulau yang Anda lihat di sebagian besar trip perahu Komodo, sesuai urutan yang biasa kami kunjungi. Setiap trip punya rutenya sendiri; rencana perjalanan lengkap ada di kartu masing-masing trip.",
+    "stops": {
+      "labuanBajo": {
+        "name": "Labuan Bajo",
+        "text": "Tempat semuanya dimulai. Kami menjemput Anda di hotel atau bandara, lalu menuju pelabuhan."
+      },
+      "kelorKalong": {
+        "name": "Pulau Kelor dan Kalong",
+        "text": "Mendaki singkat dan snorkeling di Kelor, lalu matahari terbenam di Kalong, saat ribuan kelelawar keluar dari hutan bakau."
+      },
+      "padar": {
+        "name": "Pulau Padar",
+        "text": "Pendakian sebelum fajar ke puncak untuk melihat matahari terbit di atas tiga teluk."
+      },
+      "pinkBeach": {
+        "name": "Pink Beach",
+        "text": "Sarapan di atas kapal, lalu snorkeling dan bersantai di pasir kemerahan muda."
+      },
+      "komodo": {
+        "name": "Pulau Komodo",
+        "text": "Berjalan di taman nasional untuk melihat komodo dan satwa lainnya."
+      }
+    },
+    "cta": "Tanya soal rute"
   }
 }

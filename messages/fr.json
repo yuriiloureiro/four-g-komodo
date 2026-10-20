@@ -215,5 +215,33 @@
     "text": "La page que vous cherchez n'existe pas ou a été déplacée. Reprenons le cap.",
     "home": "Retour à l'accueil",
     "whatsapp": "Écrire sur WhatsApp"
+  },
+  "Route": {
+    "eyebrow": "L'itinéraire",
+    "heading": "Un itinéraire classique à Komodo, étape par étape",
+    "intro": "Les îles que vous verrez lors de la plupart des excursions en bateau à Komodo, dans l'ordre où nous les visitons habituellement. Chaque voyage a son propre itinéraire ; le détail exact figure sur la fiche de chaque voyage.",
+    "stops": {
+      "labuanBajo": {
+        "name": "Labuan Bajo",
+        "text": "Tout commence ici. Nous venons vous chercher à votre hôtel ou à l'aéroport et partons vers le port."
+      },
+      "kelorKalong": {
+        "name": "Îles Kelor et Kalong",
+        "text": "Une courte randonnée et du snorkeling à Kelor, puis le coucher du soleil à Kalong, quand des milliers de chauves-souris quittent la mangrove."
+      },
+      "padar": {
+        "name": "Île de Padar",
+        "text": "Une randonnée avant l'aube jusqu'au sommet pour voir le soleil se lever sur trois baies."
+      },
+      "pinkBeach": {
+        "name": "Pink Beach",
+        "text": "Petit-déjeuner à bord, puis snorkeling et détente sur le sable aux reflets roses."
+      },
+      "komodo": {
+        "name": "Île de Komodo",
+        "text": "Une marche dans le parc pour voir les dragons de Komodo et d'autres animaux."
+      }
+    },
+    "cta": "Poser une question sur un itinéraire"
   }
 }
