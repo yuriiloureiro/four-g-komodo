@@ -209,5 +209,11 @@
     "illustrative": "Certaines photos de ce site sont illustratives.",
     "rights": "Tous droits réservés.",
     "credit": "Site réalisé par"
+  },
+  "NotFound": {
+    "title": "Cette page a dérivé",
+    "text": "La page que vous cherchez n'existe pas ou a été déplacée. Reprenons le cap.",
+    "home": "Retour à l'accueil",
+    "whatsapp": "Écrire sur WhatsApp"
   }
 }

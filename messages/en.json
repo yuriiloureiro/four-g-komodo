@@ -209,5 +209,11 @@
     "illustrative": "Some photos on this website are illustrative.",
     "rights": "All rights reserved.",
     "credit": "Website by"
+  },
+  "NotFound": {
+    "title": "This page drifted away",
+    "text": "The page you are looking for does not exist or has moved. Let's get you back on course.",
+    "home": "Back to home",
+    "whatsapp": "Chat on WhatsApp"
   }
 }
