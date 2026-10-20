@@ -129,5 +129,25 @@
         "alt": "Conical thatched houses of Wae Rebo village among the mountains of Flores"
       }
     }
+  },
+  "HowToBook": {
+    "eyebrow": "How it works",
+    "heading": "Book in three simple steps",
+    "intro": "No forms and no account. You talk straight to the team.",
+    "steps": {
+      "one": {
+        "title": "Choose",
+        "text": "Pick a trip, a room, or both. Not sure yet? Use the trip planner at the top of the page or just ask us."
+      },
+      "two": {
+        "title": "Send a message",
+        "text": "Tell us your dates and how many people are travelling. One tap opens WhatsApp with the message ready."
+      },
+      "three": {
+        "title": "We confirm",
+        "text": "We reply with price and availability and agree the details with you."
+      }
+    },
+    "cta": "Start on WhatsApp"
   }
 }
