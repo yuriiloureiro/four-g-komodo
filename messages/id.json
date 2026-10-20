@@ -149,5 +149,45 @@
       }
     },
     "cta": "Mulai lewat WhatsApp"
+  },
+  "Faq": {
+    "eyebrow": "Perlu diketahui",
+    "heading": "Pertanyaan yang sering kami terima",
+    "items": {
+      "airport": {
+        "q": "Apakah homestay dekat dengan bandara?",
+        "a": "Ya, sekitar 2 km dari bandara Labuan Bajo. Transfer tersedia dengan biaya tambahan; tanyakan saat memesan."
+      },
+      "book": {
+        "q": "Bagaimana cara memesan?",
+        "a": "Kirim pesan lewat WhatsApp berisi tanggal dan jumlah wisatawan. Kami membalas dengan harga dan ketersediaan, lalu menyepakati detailnya bersama Anda. Tidak ada formulir atau akun."
+      },
+      "prices": {
+        "q": "Apakah harga trip per orang?",
+        "a": "Ya. Harga per orang, dalam rupiah (IDR). Harga akhir dan ketersediaan kami konfirmasi lewat WhatsApp."
+      },
+      "included": {
+        "q": "Apa saja yang termasuk dalam trip?",
+        "a": "Setiap trip memiliki bagian rencana perjalanan dan harga yang menjelaskan apa yang termasuk dan tidak. Jika ada yang kurang jelas, tanyakan lewat WhatsApp sebelum memutuskan."
+      },
+      "rooms": {
+        "q": "Apakah kamar punya AC, Wi-Fi, dan kamar mandi pribadi?",
+        "a": "Ketiga kamar punya AC dan Wi-Fi gratis. Kamar Deluxe dan Superior memiliki kamar mandi pribadi dengan bak mandi. Kamar Double memakai kamar mandi bersama."
+      },
+      "extras": {
+        "q": "Bisakah saya menyewa skuter atau mencuci pakaian?",
+        "a": "Bisa. Sewa skuter {scooter} per hari dan laundry {laundry} per kg."
+      },
+      "languages": {
+        "q": "Tim berbahasa apa?",
+        "a": "Bahasa Inggris dan Indonesia. Situs ini juga tersedia dalam bahasa Spanyol, Portugis, Jerman, dan Prancis, tetapi pesan lewat WhatsApp sebaiknya ditulis dalam bahasa Inggris atau Indonesia."
+      },
+      "season": {
+        "q": "Kapan waktu terbaik mengunjungi Komodo?",
+        "a": "Laut biasanya lebih tenang pada musim kemarau, kira-kira April sampai Desember. Sebutkan tanggal Anda lewat WhatsApp dan kami jelaskan apa yang bisa diharapkan."
+      }
+    },
+    "more": "Masih ada pertanyaan?",
+    "cta": "Tanya lewat WhatsApp"
   }
 }

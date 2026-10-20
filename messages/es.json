@@ -149,5 +149,45 @@
       }
     },
     "cta": "Empezar por WhatsApp"
+  },
+  "Faq": {
+    "eyebrow": "Conviene saber",
+    "heading": "Las preguntas que más nos hacen",
+    "items": {
+      "airport": {
+        "q": "¿El homestay está cerca del aeropuerto?",
+        "a": "Sí, a unos 2 km del aeropuerto de Labuan Bajo. Hay traslados disponibles con coste adicional; pregúntanos al reservar."
+      },
+      "book": {
+        "q": "¿Cómo reservo?",
+        "a": "Envíanos un mensaje por WhatsApp con tus fechas y el número de viajeros. Respondemos con el precio y la disponibilidad y acordamos los detalles contigo. No hay formularios ni cuentas."
+      },
+      "prices": {
+        "q": "¿Los precios de los viajes son por persona?",
+        "a": "Sí. Los precios son por persona, en rupias indonesias (IDR). El precio final y la disponibilidad se confirman contigo por WhatsApp."
+      },
+      "included": {
+        "q": "¿Qué incluyen los viajes?",
+        "a": "Cada viaje tiene una sección de itinerario y precios con lo que incluye y lo que no. Si algo no está claro, pregúntanos por WhatsApp antes de decidir."
+      },
+      "rooms": {
+        "q": "¿Las habitaciones tienen aire acondicionado, Wi-Fi y baño privado?",
+        "a": "Las tres habitaciones tienen aire acondicionado y Wi-Fi gratis. Las habitaciones Deluxe y Superior tienen baño privado con bañera. La habitación doble tiene baño compartido."
+      },
+      "extras": {
+        "q": "¿Puedo alquilar un scooter o lavar la ropa?",
+        "a": "Sí. El scooter cuesta {scooter} al día y la lavandería {laundry} por kg."
+      },
+      "languages": {
+        "q": "¿Qué idiomas habla el equipo?",
+        "a": "Inglés e indonesio. Esta web también está en español, portugués, alemán y francés, pero los mensajes por WhatsApp es mejor escribirlos en inglés o indonesio."
+      },
+      "season": {
+        "q": "¿Cuál es la mejor época para visitar Komodo?",
+        "a": "El mar suele estar más tranquilo en la estación seca, aproximadamente de abril a diciembre. Dinos tus fechas por WhatsApp y te contamos qué esperar."
+      }
+    },
+    "more": "¿Tienes otra pregunta?",
+    "cta": "Pregunta por WhatsApp"
   }
 }

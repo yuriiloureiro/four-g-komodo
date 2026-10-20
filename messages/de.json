@@ -149,5 +149,45 @@
       }
     },
     "cta": "Per WhatsApp starten"
+  },
+  "Faq": {
+    "eyebrow": "Gut zu wissen",
+    "heading": "Fragen, die wir oft hören",
+    "items": {
+      "airport": {
+        "q": "Liegt das Homestay in der Nähe des Flughafens?",
+        "a": "Ja, etwa 2 km vom Flughafen Labuan Bajo entfernt. Transfers sind gegen Aufpreis möglich; fragen Sie uns bei der Buchung."
+      },
+      "book": {
+        "q": "Wie buche ich?",
+        "a": "Schreiben Sie uns per WhatsApp Ihre Reisedaten und die Zahl der Reisenden. Wir antworten mit Preis und Verfügbarkeit und klären die Details mit Ihnen. Es gibt keine Formulare und kein Konto."
+      },
+      "prices": {
+        "q": "Gelten die Tourpreise pro Person?",
+        "a": "Ja. Die Preise gelten pro Person und sind in indonesischen Rupiah (IDR) angegeben. Den endgültigen Preis und die Verfügbarkeit bestätigen wir Ihnen per WhatsApp."
+      },
+      "included": {
+        "q": "Was ist in den Touren enthalten?",
+        "a": "Jede Tour hat einen Bereich mit Reiseverlauf und Preisen, der zeigt, was enthalten ist und was nicht. Wenn etwas unklar ist, fragen Sie uns per WhatsApp, bevor Sie sich entscheiden."
+      },
+      "rooms": {
+        "q": "Haben die Zimmer Klimaanlage, WLAN und ein eigenes Bad?",
+        "a": "Alle drei Zimmer haben Klimaanlage und kostenloses WLAN. Das Deluxe- und das Superior-Zimmer haben ein eigenes Bad mit Badewanne. Das Doppelzimmer hat ein Gemeinschaftsbad."
+      },
+      "extras": {
+        "q": "Kann ich einen Roller mieten oder Wäsche waschen lassen?",
+        "a": "Ja. Der Roller kostet {scooter} pro Tag, die Wäsche {laundry} pro kg."
+      },
+      "languages": {
+        "q": "Welche Sprachen spricht das Team?",
+        "a": "Englisch und Indonesisch. Diese Website gibt es auch auf Spanisch, Portugiesisch, Deutsch und Französisch, aber Nachrichten per WhatsApp schreiben Sie am besten auf Englisch oder Indonesisch."
+      },
+      "season": {
+        "q": "Wann ist die beste Reisezeit für Komodo?",
+        "a": "Das Meer ist in der Trockenzeit meist ruhiger, ungefähr von April bis Dezember. Nennen Sie uns Ihre Reisedaten per WhatsApp, dann sagen wir Ihnen, was Sie erwartet."
+      }
+    },
+    "more": "Noch Fragen?",
+    "cta": "Per WhatsApp fragen"
   }
 }

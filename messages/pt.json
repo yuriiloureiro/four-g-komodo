@@ -149,5 +149,45 @@
       }
     },
     "cta": "Começar pelo WhatsApp"
+  },
+  "Faq": {
+    "eyebrow": "Bom saber",
+    "heading": "As perguntas que mais recebemos",
+    "items": {
+      "airport": {
+        "q": "O homestay fica perto do aeroporto?",
+        "a": "Sim, a cerca de 2 km do aeroporto de Labuan Bajo. Há transfer disponível com custo adicional; pergunte na hora da reserva."
+      },
+      "book": {
+        "q": "Como faço a reserva?",
+        "a": "Mande uma mensagem pelo WhatsApp com as datas e o número de viajantes. Respondemos com o preço e a disponibilidade e combinamos os detalhes com você. Não há formulários nem cadastro."
+      },
+      "prices": {
+        "q": "Os preços dos passeios são por pessoa?",
+        "a": "Sim. Os preços são por pessoa, em rupias indonésias (IDR). O valor final e a disponibilidade são confirmados com você pelo WhatsApp."
+      },
+      "included": {
+        "q": "O que está incluído nos passeios?",
+        "a": "Cada passeio tem uma seção de roteiro e preços com o que está incluído e o que não está. Se algo não ficar claro, pergunte pelo WhatsApp antes de decidir."
+      },
+      "rooms": {
+        "q": "Os quartos têm ar-condicionado, Wi-Fi e banheiro privativo?",
+        "a": "Os três quartos têm ar-condicionado e Wi-Fi grátis. Os quartos Deluxe e Superior têm banheiro privativo com banheira. O Quarto Duplo tem banheiro compartilhado."
+      },
+      "extras": {
+        "q": "Posso alugar scooter ou lavar roupa?",
+        "a": "Sim. O aluguel de scooter custa {scooter} por dia e a lavanderia {laundry} por kg."
+      },
+      "languages": {
+        "q": "Em que idiomas a equipe atende?",
+        "a": "Inglês e indonésio. Este site também existe em espanhol, português, alemão e francês, mas as mensagens no WhatsApp são melhores em inglês ou indonésio."
+      },
+      "season": {
+        "q": "Qual a melhor época para visitar Komodo?",
+        "a": "O mar costuma ficar mais calmo na estação seca, de abril a dezembro, aproximadamente. Diga suas datas pelo WhatsApp e contamos o que esperar."
+      }
+    },
+    "more": "Ficou com alguma dúvida?",
+    "cta": "Pergunte pelo WhatsApp"
   }
 }

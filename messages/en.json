@@ -149,5 +149,45 @@
       }
     },
     "cta": "Start on WhatsApp"
+  },
+  "Faq": {
+    "eyebrow": "Good to know",
+    "heading": "Questions we hear often",
+    "items": {
+      "airport": {
+        "q": "Is the homestay close to the airport?",
+        "a": "Yes, about 2 km from Labuan Bajo airport. Transfers are available for an extra fee; ask us when you book."
+      },
+      "book": {
+        "q": "How do I book?",
+        "a": "Send us a message on WhatsApp with your dates and the number of travellers. We reply with price and availability and agree the details with you. There are no forms or accounts."
+      },
+      "prices": {
+        "q": "Are trip prices per person?",
+        "a": "Yes. Trip prices are per person, in Indonesian rupiah (IDR). The final price and availability are confirmed with you on WhatsApp."
+      },
+      "included": {
+        "q": "What is included in the trips?",
+        "a": "Each trip card has an itinerary and prices section that lists what is and is not included. If something is not clear, ask us on WhatsApp before you decide."
+      },
+      "rooms": {
+        "q": "Do the rooms have air conditioning, Wi-Fi and a private bathroom?",
+        "a": "All three rooms have air conditioning and free Wi-Fi. The Deluxe and Superior rooms have a private bathroom with a bathtub. The Double Room has a shared bathroom."
+      },
+      "extras": {
+        "q": "Can I rent a scooter or do laundry?",
+        "a": "Yes. Scooter rental is {scooter} per day and laundry is {laundry} per kg."
+      },
+      "languages": {
+        "q": "Which languages does the team speak?",
+        "a": "English and Indonesian. This website is also available in Spanish, Portuguese, German and French, but messages on WhatsApp are best written in English or Indonesian."
+      },
+      "season": {
+        "q": "When is the best time to visit Komodo?",
+        "a": "The sea is usually calmer in the dry season, roughly April to December. Tell us your dates on WhatsApp and we will tell you what to expect."
+      }
+    },
+    "more": "Still have a question?",
+    "cta": "Ask on WhatsApp"
   }
 }
