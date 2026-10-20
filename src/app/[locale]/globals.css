@@ -172,13 +172,12 @@ h3 {
   from {
     background-color: var(--color-sand, #e9d8b4);
     border-color: rgb(15 47 51 / 0.3);
-    color: rgb(15 47 51 / 0.5);
+    color: rgb(15 47 51 / 0.7);
     transform: scale(0.8);
   }
 }
 @keyframes route-body-on {
   from {
-    opacity: 0.35;
     transform: translateY(0.75rem);
   }
 }
