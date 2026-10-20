@@ -189,5 +189,25 @@
     },
     "more": "Noch Fragen?",
     "cta": "Per WhatsApp fragen"
+  },
+  "Contact": {
+    "eyebrow": "So finden Sie uns",
+    "heading": "Besuchen Sie uns in Labuan Bajo",
+    "intro": "Wir sind nur wenige Minuten vom Flughafen entfernt und eine gute Basis für die Inseln. Am schnellsten erreichen Sie uns über WhatsApp.",
+    "address": "Adresse",
+    "whatsapp": "WhatsApp",
+    "cta": "Per WhatsApp schreiben",
+    "airport": "Etwa 2 km vom Flughafen Labuan Bajo",
+    "mapTitle": "In Google Maps öffnen",
+    "mapHint": "Route, Fotos und Bewertungen in Google Maps."
+  },
+  "Footer": {
+    "tagline": "Homestay und Bootstouren in Labuan Bajo, Flores, Indonesien.",
+    "nav": "Entdecken",
+    "contactTitle": "Kontakt",
+    "license": "Lizenznr.",
+    "illustrative": "Einige Fotos auf dieser Website sind illustrativ.",
+    "rights": "Alle Rechte vorbehalten.",
+    "credit": "Website von"
   }
 }

@@ -189,5 +189,25 @@
     },
     "more": "Ficou com alguma dúvida?",
     "cta": "Pergunte pelo WhatsApp"
+  },
+  "Contact": {
+    "eyebrow": "Encontre-nos",
+    "heading": "Venha nos visitar em Labuan Bajo",
+    "intro": "Estamos a poucos minutos do aeroporto e somos uma boa base para as ilhas. O jeito mais rápido de falar com a gente é o WhatsApp.",
+    "address": "Endereço",
+    "whatsapp": "WhatsApp",
+    "cta": "Falar pelo WhatsApp",
+    "airport": "A cerca de 2 km do aeroporto de Labuan Bajo",
+    "mapTitle": "Abrir no Google Maps",
+    "mapHint": "Rotas, fotos e avaliações no Google Maps."
+  },
+  "Footer": {
+    "tagline": "Hospedagem e passeios de barco em Labuan Bajo, Flores, Indonésia.",
+    "nav": "Explorar",
+    "contactTitle": "Contato",
+    "license": "Nº da licença",
+    "illustrative": "Algumas fotos deste site são ilustrativas.",
+    "rights": "Todos os direitos reservados.",
+    "credit": "Site desenvolvido por"
   }
 }

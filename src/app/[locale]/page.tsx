@@ -6,6 +6,8 @@ import { Trust } from "@/components/sections/Trust";
 import { Destinations } from "@/components/sections/Destinations";
 import { HowToBook } from "@/components/sections/HowToBook";
 import { Faq } from "@/components/sections/Faq";
+import { Contact } from "@/components/sections/Contact";
+import { Footer } from "@/components/layout/Footer";
 
 export default function HomePage() {
   return (
@@ -19,8 +21,9 @@ export default function HomePage() {
         <Destinations />
         <HowToBook />
         <Faq />
-        {/* próximas seções entram aqui */}
+        <Contact />
       </main>
+      <Footer />
     </>
   );
 }
