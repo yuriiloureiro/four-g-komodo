@@ -1,5 +1,6 @@
 import { useLocale, useTranslations } from "next-intl";
 import { whatsappUrl } from "@/lib/whatsapp";
+import { Decor } from "@/components/layout/Decor";
 
 // Ordem das paradas = ordem do roteiro clássico (as chaves vêm de messages/*.json > Route.stops)
 const STOPS = [
@@ -23,12 +24,16 @@ export function Route() {
     <section
       id="route"
       aria-labelledby="route-heading"
-      className="scroll-mt-16 bg-deep px-4 py-20 text-paper sm:px-6 lg:scroll-mt-20 lg:px-8 lg:py-28"
+      className="relative isolate scroll-mt-16 overflow-clip bg-sand px-4 py-20 sm:px-6 lg:scroll-mt-20 lg:px-8 lg:py-28"
     >
+      <Decor
+        name="phinisi"
+        className="-bottom-4 -left-16 w-72 lg:-left-24 lg:w-[34rem]"
+      />
       <div className="mx-auto grid max-w-7xl gap-12 lg:grid-cols-[5fr_7fr] lg:gap-20">
         {/* No desktop, o título fica "grudado" enquanto a rota corre ao lado */}
         <header className="lg:sticky lg:top-28 lg:self-start">
-          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em] text-orange">
+          <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em]">
             {t("eyebrow")}
           </p>
           <h2
@@ -37,12 +42,12 @@ export function Route() {
           >
             {t("heading")}
           </h2>
-          <p className="mt-5 max-w-xl text-lg text-paper/80">{t("intro")}</p>
+          <p className="mt-5 max-w-xl text-lg text-deep/80">{t("intro")}</p>
           <a
             href={ctaUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-8 inline-flex min-h-11 items-center rounded-full bg-orange px-6 font-semibold text-deep transition-transform hover:scale-[1.03] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-paper"
+            className="mt-8 inline-flex min-h-11 items-center rounded-full bg-orange px-6 font-semibold text-deep transition-transform hover:scale-[1.03] active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-deep"
           >
             {t("cta")}
           </a>
@@ -67,7 +72,7 @@ export function Route() {
                 <h3 className="font-display text-2xl font-extrabold sm:text-3xl">
                   {t(`stops.${key}.name`)}
                 </h3>
-                <p className="mt-2 max-w-md text-paper/80">
+                <p className="mt-2 max-w-md text-deep/80">
                   {t(`stops.${key}.text`)}
                 </p>
               </div>

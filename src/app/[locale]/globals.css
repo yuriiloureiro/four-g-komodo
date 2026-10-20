@@ -74,7 +74,9 @@ h3 {
   html[data-reveal="on"] .reveal {
     transition:
       opacity 700ms cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0ms),
-      transform 700ms cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0ms);
+      transform 700ms cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0ms),
+      translate 300ms ease,
+      box-shadow 300ms ease;
   }
   html[data-reveal="on"] .reveal:not(.is-visible) {
     opacity: 0;
@@ -121,7 +123,7 @@ h3 {
   top: 1.125rem; /* centro da bolinha */
   width: 2px;
   height: 100%; /* até o centro da próxima bolinha */
-  background: rgb(233 216 180 / 0.25);
+  background: rgb(15 47 51 / 0.2);
   /* a máscara transforma a linha cheia em tracejada */
   -webkit-mask-image: repeating-linear-gradient(
     to bottom,
@@ -168,9 +170,9 @@ h3 {
 }
 @keyframes route-dot-on {
   from {
-    background-color: var(--color-deep, #0f2f33);
-    border-color: rgb(233 216 180 / 0.4);
-    color: var(--color-sand, #e9d8b4);
+    background-color: var(--color-sand, #e9d8b4);
+    border-color: rgb(15 47 51 / 0.3);
+    color: rgb(15 47 51 / 0.5);
     transform: scale(0.8);
   }
 }
@@ -179,4 +181,50 @@ h3 {
     opacity: 0.35;
     transform: translateY(0.75rem);
   }
+}
+
+/* ===== Desenhos decorativos: deslizam devagar enquanto a seção passa ===== */
+/* Usa a propriedade "translate" (separada de "transform") para não brigar com outros efeitos. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .decor {
+      animation: decor-drift linear both;
+      animation-timeline: view();
+      animation-range: cover 0% cover 100%;
+    }
+  }
+}
+@keyframes decor-drift {
+  from {
+    translate: 0 2.5rem;
+  }
+  to {
+    translate: 0 -2.5rem;
+  }
+}
+
+/* ===== Micro-interações ===== */
+
+/* Mouse: card sobe um pouco, ganha sombra, e a foto do passeio dá um zoom lento.
+   "translate" é separado de "transform", então não atrapalha a entrada ao rolar. */
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  #trips article:hover,
+  #stay > div > ul > li:hover {
+    translate: 0 -0.25rem;
+    box-shadow: 0 18px 40px -18px rgb(15 47 51 / 0.35);
+  }
+  #trips article img {
+    transition: transform 900ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  #trips article:hover img {
+    transform: scale(1.05);
+  }
+}
+
+/* Toque: o cabeçalho "Roteiro · Preços" confirma o toque com um fundo suave */
+#trips summary {
+  transition: background-color 150ms ease;
+}
+#trips summary:active {
+  background-color: rgb(15 47 51 / 0.06);
 }

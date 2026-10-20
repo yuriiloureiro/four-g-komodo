@@ -1,5 +1,6 @@
 import { useLocale, useTranslations } from "next-intl";
 import { whatsappUrl } from "@/lib/whatsapp";
+import { Decor } from "@/components/layout/Decor";
 
 const STEPS = ["one", "two", "three"] as const;
 
@@ -16,8 +17,12 @@ export function HowToBook() {
     <section
       id="how-to-book"
       aria-labelledby="how-to-book-heading"
-      className="scroll-mt-16 bg-paper px-4 py-20 sm:px-6 lg:scroll-mt-20 lg:px-8 lg:py-28"
+      className="relative isolate scroll-mt-16 overflow-clip bg-paper px-4 py-20 sm:px-6 lg:scroll-mt-20 lg:px-8 lg:py-28"
     >
+      <Decor
+        name="dragon"
+        className="bottom-4 right-2 w-64 lg:bottom-10 lg:right-8 lg:w-[28rem]"
+      />
       <div className="mx-auto max-w-7xl">
         <header className="mb-12 max-w-3xl lg:mb-16">
           <p className="mb-3 text-sm font-semibold uppercase tracking-[0.18em]">
