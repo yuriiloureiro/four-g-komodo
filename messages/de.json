@@ -209,5 +209,11 @@
     "illustrative": "Einige Fotos auf dieser Website sind illustrativ.",
     "rights": "Alle Rechte vorbehalten.",
     "credit": "Website von"
+  },
+  "NotFound": {
+    "title": "Diese Seite ist abgetrieben",
+    "text": "Die gesuchte Seite existiert nicht oder wurde verschoben. Zurück auf Kurs.",
+    "home": "Zur Startseite",
+    "whatsapp": "Per WhatsApp schreiben"
   }
 }

@@ -209,5 +209,11 @@
     "illustrative": "Beberapa foto di situs ini hanya ilustrasi.",
     "rights": "Hak cipta dilindungi.",
     "credit": "Situs dibuat oleh"
+  },
+  "NotFound": {
+    "title": "Halaman ini hanyut entah ke mana",
+    "text": "Halaman yang Anda cari tidak ada atau sudah dipindahkan. Mari kembali ke jalur.",
+    "home": "Kembali ke beranda",
+    "whatsapp": "Chat lewat WhatsApp"
   }
 }

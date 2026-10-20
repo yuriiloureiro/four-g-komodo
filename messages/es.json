@@ -209,5 +209,11 @@
     "illustrative": "Algunas fotos de esta web son ilustrativas.",
     "rights": "Todos los derechos reservados.",
     "credit": "Sitio web por"
+  },
+  "NotFound": {
+    "title": "Esta página se fue a la deriva",
+    "text": "La página que buscas no existe o cambió de lugar. Volvamos al rumbo.",
+    "home": "Volver al inicio",
+    "whatsapp": "Escribir por WhatsApp"
   }
 }
