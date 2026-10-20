@@ -6,6 +6,7 @@ import { getMessages, getTranslations } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import "./globals.css";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
+import type { Metadata, Viewport } from "next";
 
 // Títulos: serifada com personalidade (fonte variável, peso ajustável por CSS)
 const fraunces = Fraunces({
@@ -34,6 +35,11 @@ const OG_LOCALE: Record<string, string> = {
   de: "de_DE",
   id: "id_ID",
   fr: "fr_FR",
+};
+
+// Cor da barra do navegador no celular (verde-escuro da marca)
+export const viewport: Viewport = {
+  themeColor: "#0F2F33",
 };
 
 // Título, descrição, canonical, hreflang e Open Graph na língua da página
