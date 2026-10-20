@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Fraunces, DM_Sans } from "next/font/google";
 import { notFound } from "next/navigation";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
@@ -6,7 +6,6 @@ import { getMessages, getTranslations } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import "./globals.css";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
-import type { Metadata, Viewport } from "next";
 
 // Títulos: serifada com personalidade (fonte variável, peso ajustável por CSS)
 const fraunces = Fraunces({
