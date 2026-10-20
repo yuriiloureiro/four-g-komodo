@@ -8,10 +8,12 @@ import { HowToBook } from "@/components/sections/HowToBook";
 import { Faq } from "@/components/sections/Faq";
 import { Contact } from "@/components/sections/Contact";
 import { Footer } from "@/components/layout/Footer";
+import { JsonLd } from "@/components/seo/JsonLd";
 
 export default function HomePage() {
   return (
     <>
+      <JsonLd />
       <Header />
       <main id="main" className="flex-1">
         <Hero />

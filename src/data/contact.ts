@@ -1,6 +1,7 @@
 // Dados de contato e localização. Se algo mudar (endereço, licença), altere só aqui.
 export const CONTACT = {
   phoneDisplay: "+62 853-3825-2325",
+  phoneE164: "+6285338252325", // formato internacional, usado nos dados estruturados
   addressLines: [
     "Jl. Wisata, Batu Cermin",
     "Kec. Komodo, Kab. Manggarai Barat",
