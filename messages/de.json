@@ -129,5 +129,25 @@
         "alt": "Kegelförmige Strohhäuser des Dorfes Wae Rebo in den Bergen von Flores"
       }
     }
+  },
+  "HowToBook": {
+    "eyebrow": "So funktioniert's",
+    "heading": "In drei einfachen Schritten buchen",
+    "intro": "Keine Formulare, kein Konto. Sie sprechen direkt mit dem Team.",
+    "steps": {
+      "one": {
+        "title": "Auswählen",
+        "text": "Wählen Sie eine Tour, ein Zimmer oder beides. Noch unsicher? Nutzen Sie den Reiseplaner oben auf der Seite oder fragen Sie uns einfach."
+      },
+      "two": {
+        "title": "Nachricht senden",
+        "text": "Nennen Sie uns Ihre Reisedaten und die Personenzahl. Ein Tipp öffnet WhatsApp mit fertiger Nachricht."
+      },
+      "three": {
+        "title": "Wir bestätigen",
+        "text": "Wir antworten mit Preis und Verfügbarkeit und klären die Details mit Ihnen."
+      }
+    },
+    "cta": "Per WhatsApp starten"
   }
 }

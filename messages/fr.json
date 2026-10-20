@@ -129,5 +129,25 @@
         "alt": "Maisons coniques au toit de chaume du village de Wae Rebo, dans les montagnes de Flores"
       }
     }
+  },
+  "HowToBook": {
+    "eyebrow": "Comment ça marche",
+    "heading": "Réservez en trois étapes simples",
+    "intro": "Pas de formulaire, pas de compte. Vous parlez directement à l'équipe.",
+    "steps": {
+      "one": {
+        "title": "Choisissez",
+        "text": "Choisissez un voyage, une chambre, ou les deux. Pas encore sûr ? Utilisez le planificateur en haut de page ou posez-nous simplement la question."
+      },
+      "two": {
+        "title": "Envoyez un message",
+        "text": "Indiquez vos dates et le nombre de voyageurs. Un geste ouvre WhatsApp avec le message prêt."
+      },
+      "three": {
+        "title": "Nous confirmons",
+        "text": "Nous répondons avec le prix et les disponibilités, puis convenons des détails avec vous."
+      }
+    },
+    "cta": "Commencer sur WhatsApp"
   }
 }

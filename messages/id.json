@@ -129,5 +129,25 @@
         "alt": "Rumah kerucut beratap jerami di desa Wae Rebo di antara pegunungan Flores"
       }
     }
+  },
+  "HowToBook": {
+    "eyebrow": "Cara kerjanya",
+    "heading": "Pesan dalam tiga langkah mudah",
+    "intro": "Tanpa formulir dan tanpa akun. Anda langsung bicara dengan tim kami.",
+    "steps": {
+      "one": {
+        "title": "Pilih",
+        "text": "Pilih trip, kamar, atau keduanya. Belum yakin? Gunakan perencana trip di bagian atas halaman atau tanyakan saja kepada kami."
+      },
+      "two": {
+        "title": "Kirim pesan",
+        "text": "Sebutkan tanggal dan jumlah orang yang bepergian. Satu ketukan membuka WhatsApp dengan pesan yang sudah siap."
+      },
+      "three": {
+        "title": "Kami konfirmasi",
+        "text": "Kami membalas dengan harga dan ketersediaan, lalu menyepakati detailnya bersama Anda."
+      }
+    },
+    "cta": "Mulai lewat WhatsApp"
   }
 }

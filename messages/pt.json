@@ -129,5 +129,25 @@
         "alt": "Casas cônicas de palha da aldeia de Wae Rebo entre as montanhas de Flores"
       }
     }
+  },
+  "HowToBook": {
+    "eyebrow": "Como funciona",
+    "heading": "Reserve em três passos simples",
+    "intro": "Sem formulários e sem cadastro. Você fala direto com a equipe.",
+    "steps": {
+      "one": {
+        "title": "Escolha",
+        "text": "Escolha um passeio, um quarto ou os dois. Ainda não sabe? Use o planejador no topo da página ou simplesmente pergunte."
+      },
+      "two": {
+        "title": "Envie uma mensagem",
+        "text": "Diga as datas e quantas pessoas vão viajar. Um toque abre o WhatsApp com a mensagem pronta."
+      },
+      "three": {
+        "title": "Nós confirmamos",
+        "text": "Respondemos com o preço e a disponibilidade e combinamos os detalhes com você."
+      }
+    },
+    "cta": "Começar pelo WhatsApp"
   }
 }

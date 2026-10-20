@@ -129,5 +129,25 @@
         "alt": "Casas cónicas con techo de paja del pueblo de Wae Rebo entre las montañas de Flores"
       }
     }
+  },
+  "HowToBook": {
+    "eyebrow": "Cómo funciona",
+    "heading": "Reserva en tres pasos sencillos",
+    "intro": "Sin formularios ni cuentas. Hablas directamente con el equipo.",
+    "steps": {
+      "one": {
+        "title": "Elige",
+        "text": "Escoge un viaje, una habitación o ambos. ¿Aún no lo tienes claro? Usa el planificador de la parte superior o simplemente pregúntanos."
+      },
+      "two": {
+        "title": "Envía un mensaje",
+        "text": "Dinos tus fechas y cuántas personas viajan. Con un toque se abre WhatsApp con el mensaje listo."
+      },
+      "three": {
+        "title": "Te confirmamos",
+        "text": "Respondemos con el precio y la disponibilidad y acordamos los detalles contigo."
+      }
+    },
+    "cta": "Empezar por WhatsApp"
   }
 }

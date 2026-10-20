@@ -4,6 +4,7 @@ import { Trips } from "@/components/sections/Trips";
 import { Stay } from "@/components/sections/Stay";
 import { Trust } from "@/components/sections/Trust";
 import { Destinations } from "@/components/sections/Destinations";
+import { HowToBook } from "@/components/sections/HowToBook";
 
 export default function HomePage() {
   return (
@@ -15,6 +16,7 @@ export default function HomePage() {
         <Trips />
         <Stay />
         <Destinations />
+        <HowToBook />
         {/* próximas seções entram aqui */}
       </main>
     </>
