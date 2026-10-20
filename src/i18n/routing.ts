@@ -5,6 +5,8 @@ export const routing = defineRouting({
   locales: ["en", "es", "pt", "de", "id", "fr"],
   // Idioma usado quando o visitante não tem preferência detectada
   defaultLocale: "en",
+  // Já definimos o hreflang no HTML e no sitemap; evita um segundo, conflitante, no cabeçalho HTTP
+  alternateLinks: false,
 });
 
 // Tipo "en" | "es" | "pt" | "de" | "id", útil para tipar o código
