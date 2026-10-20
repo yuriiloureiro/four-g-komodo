@@ -5,8 +5,7 @@ import { useLocale, useTranslations } from "next-intl";
 import { TRIP_KEYS, tripPlanUrl } from "@/lib/whatsapp";
 
 const fieldClass =
-  "min-h-12 w-full rounded-xl border border-deep/25 bg-white px-4 text-base text-deep";
-
+  "block h-12 w-full min-w-0 rounded-xl border border-deep/25 bg-white px-4 text-left text-base text-deep";
 export function TripPlanner() {
   const t = useTranslations("Hero.planner");
   const locale = useLocale();
@@ -39,7 +38,7 @@ export function TripPlanner() {
         {t("title")}
       </h2>
 
-      <div className="grid grid-cols-2 gap-4 lg:grid-cols-[2fr_1.2fr_0.8fr_auto] lg:items-end">
+      <div className="grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)] gap-4 lg:grid-cols-[2fr_1.2fr_0.8fr_auto] lg:items-end">
         <div className="col-span-2 flex flex-col gap-1.5 lg:col-span-1">
           <label htmlFor={tripId} className="text-sm font-semibold">
             {t("trip")}
@@ -58,7 +57,7 @@ export function TripPlanner() {
           </select>
         </div>
 
-        <div className="flex flex-col gap-1.5">
+        <div className="flex min-w-0 flex-col gap-1.5">
           <label htmlFor={dateId} className="text-sm font-semibold">
             {t("date")}
           </label>
@@ -68,7 +67,7 @@ export function TripPlanner() {
             value={date}
             onChange={(event) => setDate(event.target.value)}
             aria-describedby={`${dateId}-hint`}
-            className={fieldClass}
+            className={`${fieldClass} appearance-none`}
           />
           <span
             id={`${dateId}-hint`}
@@ -78,7 +77,7 @@ export function TripPlanner() {
           </span>
         </div>
 
-        <div className="flex flex-col gap-1.5">
+        <div className="flex min-w-0 flex-col gap-1.5">
           <label htmlFor={guestsId} className="text-sm font-semibold">
             {t("guests")}
           </label>
