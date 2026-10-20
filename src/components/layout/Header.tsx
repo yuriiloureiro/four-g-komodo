@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { whatsappUrl } from "@/lib/whatsapp";
@@ -38,6 +38,11 @@ export function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
 
+  // Referências usadas para mandar o foco e prender o Tab dentro do menu
+  const headerRef = useRef<HTMLElement>(null);
+  const menuRef = useRef<HTMLDivElement>(null);
+  const toggleRef = useRef<HTMLButtonElement>(null);
+
   // Fundo sólido depois de rolar um pouco (listener passivo: não trava a rolagem)
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -45,7 +50,8 @@ export function Header() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  // Menu mobile aberto: trava a rolagem da página, fecha com Esc
+  // Menu mobile aberto: trava a rolagem da página, leva o foco para dentro,
+  // prende o Tab no cabeçalho, fecha com Esc (devolvendo o foco ao botão)
   // e fecha sozinho se a tela virar desktop
   useEffect(() => {
     if (!menuOpen) return;
@@ -53,9 +59,41 @@ export function Header() {
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
 
+    // Foco vai para o primeiro link do menu ao abrir
+    menuRef.current?.querySelector<HTMLElement>("a")?.focus();
+
+    // Elementos focáveis e visíveis do cabeçalho (inclui o menu aberto)
+    const getFocusable = () =>
+      Array.from(
+        headerRef.current?.querySelectorAll<HTMLElement>(
+          'a[href], button:not([disabled]), select, summary, input, [tabindex]:not([tabindex="-1"])',
+        ) ?? [],
+      ).filter((el) => el.getClientRects().length > 0);
+
     const onKeyDown = (event: KeyboardEvent) => {
-      if (event.key === "Escape") setMenuOpen(false);
+      if (event.key === "Escape") {
+        setMenuOpen(false);
+        toggleRef.current?.focus();
+        return;
+      }
+      if (event.key !== "Tab") return;
+
+      const items = getFocusable();
+      if (items.length === 0) return;
+      const first = items[0];
+      const last = items[items.length - 1];
+      const active = document.activeElement;
+      const outside = !headerRef.current?.contains(active);
+
+      if (event.shiftKey && (active === first || outside)) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && (active === last || outside)) {
+        event.preventDefault();
+        first.focus();
+      }
     };
+
     const desktop = window.matchMedia("(min-width: 1024px)");
     const onChange = () => {
       if (desktop.matches) setMenuOpen(false);
@@ -75,7 +113,7 @@ export function Header() {
   const textClass = light ? "text-paper" : "text-deep";
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50">
+    <header ref={headerRef} className="fixed inset-x-0 top-0 z-50">
       {/* Link para pular direto ao conteúdo (teclado e leitores de tela) */}
       <a
         href="#main"
@@ -137,6 +175,7 @@ export function Header() {
 
           <button
             type="button"
+            ref={toggleRef}
             aria-expanded={menuOpen}
             aria-controls="mobile-menu"
             aria-label={menuOpen ? t("closeMenu") : t("openMenu")}
@@ -166,6 +205,7 @@ export function Header() {
       {menuOpen && (
         <div
           id="mobile-menu"
+          ref={menuRef}
           className="fixed inset-0 flex flex-col overflow-y-auto bg-deep px-4 pb-8 pt-24 sm:px-6 lg:hidden"
         >
           <nav>
